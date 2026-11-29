@@ -1301,7 +1301,7 @@ Warning: TT: undefined function: 21
   scarico https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/10/Bollettino-Totale-Nomine-1.pdf
     OCR: pagine scansionate=1 righe GPS lette=0 righe illeggibili=0
   scarico https://miuristruzione.sharepoint.com/sites/UfficioIXsedediParma
-    collegamento di condivisione (miuristruzione.sharepoint.com/sites/UfficioIXsedediParma): tipo sconosciuto, 59249 byte, righe lette=0
+    collegamento di condivisione (miuristruzione.sharepoint.com/sites/UfficioIXsedediParma): tipo sconosciuto, 58917 byte, righe lette=0
   scarico https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/10/ReportDettDispScuola-3.pdf
     OCR: nessuna pagina scansionata nel documento
   scarico https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/10/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0009613.09-10-2026.pdf
@@ -1672,7 +1672,7 @@ Warning: TT: undefined function: 21
   anno scolastico precedente, salto: https://ra.istruzioneer.gov.it/2026/08/03/d-m-119-2024-esiti-procedura-straordinaria-di-immissione-in-ruolo-da-gps-i-fascia/
   scartati 1 allegati generici (contatti, organigramma...)
      x truzioneer.gov.it/wp-content/uploads/sites/7/2026/11/BROCHURE-2026-2027-FASE3-Ravenna3.pdf
-  pagina senza allegato riconoscibile (70570 caratteri); collegamenti a documenti: 
+  pagina senza allegato riconoscibile (70590 caratteri); collegamenti a documenti: 
      ~ https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/BROCHURE-2026-2027-FASE3-Ravenna3.pdf
      siti esterni nella pagina: www.istruzioneer.gov.it(2), gmpg.org(1), archivi.istruzioneer.it(1), istruzioneer.gov.it(1), www.google.com(1), stats.wp.com(1)
   non sembra un bollettino, ignoro: https://ra.istruzioneer.gov.it/2026/11/09/progetto-speciale-lions-infanzia-e-autismo/
@@ -2079,7 +2079,7 @@ Warning: TT: undefined function: 21
   turni letti=5 non letti=0 -> provincia completa
 -- SA Salerno --
 link da Orizzonte Scuola: 0
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/miur-usr-campania/uat-salerno : 22 (pagina di 232829 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/miur-usr-campania/uat-salerno : 22 (pagina di 232783 caratteri)
    - Personale docente - Decreto pubblicazione 11° bollettino supplenze | it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-11-bollettino-supplenze
    - Personale docente - Decreto pubblicazione 10° bollettino supplenze | it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-10-bollettino-supplenze
    - Personale docente - Decreto Pubblicazione 9° Bollettino Supplenze | .it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-9-bollettino-supplenze
@@ -2806,7 +2806,7 @@ Warning: TT: invalid function id: 136
   pagina di elenco o avviso, non è un bollettino: ignoro co-i-bollettini-nomine-al-31-agosto-o-30-giugno-2027-in-aggiornamento/
   pagina di elenco o avviso, non è un bollettino: ignoro -i-bollettini-nomine-al-31-agosto-o-30-giugno-2027-in-aggiornamento%2F
   pagina di elenco o avviso, non è un bollettino: ignoro co-i-bollettini-nomine-al-31-agosto-o-30-giugno-2027-in-aggiornamento/
-  pagina senza allegato riconoscibile (3347472 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (3347498 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: encrypted-tbn3.gstatic.com(1), www.tiktok.com(1), www.orizzontescuola.it(1)
   non sembra un bollettino, ignoro: https://profile.google.com/cp/Cg0vZy8xMXZrejAweDg1
   pagina di elenco o avviso, non è un bollettino: ignoro forma-ed-evitare-errori-iscriviti-al-webinar-come-farlo-gratuitamente/
@@ -3641,7 +3641,7 @@ Warning: TT: undefined function: 32
   turni letti=11 non letti=2 -> da verificare
 -- BG Bergamo --
 link da Orizzonte Scuola: 16
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/bergamo/albo-pretorio : 56 (pagina di 326110 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/bergamo/albo-pretorio : 56 (pagina di 326064 caratteri)
    - Nomine a tempo determinato da GPS – a.s. 2026/27 – Bollettino n. 16 | www.mim.gov.it/web/bergamo/-/nomine-a-tempo-determinato-da-gps-a-s-2026-27-bollettino-n-16
    - Nomine a tempo determinato da GPS – a.s. 2026/27 – Bollettino n. 15 | www.mim.gov.it/web/bergamo/-/nomine-a-tempo-determinato-da-gps-a-s-2026-27-bollettino-n-15
    - Nomine a tempo determinato da GPS – a.s. 2026/27 – Bollettino n. 14 | www.mim.gov.it/web/bergamo/-/nomine-a-tempo-determinato-da-gps-a-s-2026-27-bollettino-n-14
@@ -3946,7 +3946,7 @@ Warning: TT: undefined function: 32
   turni letti=14 non letti=0 -> provincia completa
 -- BS Brescia --
 link da Orizzonte Scuola: 12
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/brescia/albo-pretorio : 33 (pagina di 305957 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/brescia/albo-pretorio : 33 (pagina di 305958 caratteri)
    - Tredicesimo bollettino di nomine a tempo determinato da GAE e GPS - Es | i-nomine-a-tempo-determinato-da-gae-e-gps-esito-conferimento-nomine-a-t-d-da-i-e-ii-fascia
    - Dodicesimo bollettino di nomine a tempo determinato da GAE e GPS - Esi | i-nomine-a-tempo-determinato-da-gae-e-gps-esito-conferimento-nomine-a-t-d-da-i-e-ii-fascia
    - Undicesimo bollettino di nomine a tempo determinato da GAE e GPS - Esi | i-nomine-a-tempo-determinato-da-gae-e-gps-esito-conferimento-nomine-a-t-d-da-i-e-ii-fascia
@@ -4601,7 +4601,7 @@ Warning: TT: undefined function: 32
   turni letti=10 non letti=0 -> provincia completa
 -- CR Cremona --
 link da Orizzonte Scuola: 13
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/cremona/albo-pretorio : 41 (pagina di 278265 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/cremona/albo-pretorio : 41 (pagina di 278311 caratteri)
    - Nomine a tempo determinato personale docente – a.s. 2026/27 – Bolletti | b/cremona/-/nomine-a-tempo-determinato-personale-docente-a-s-2026-27-bollettino-26-11-2026
    - Disponibilità posti comuni e di sostegno per conferimento incarichi a  | per-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-finalizzate-all-11-bollettino
    - Nomine a tempo determinato personale docente – a.s. 2026/27 – Bolletti | b/cremona/-/nomine-a-tempo-determinato-personale-docente-a-s-2026-27-bollettino-17-11-2026
@@ -4877,7 +4877,7 @@ Warning: TT: undefined function: 21
   turni letti=11 non letti=0 -> provincia completa
 -- LC Lecco --
 link da Orizzonte Scuola: 23
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/lecco/albo-pretorio : 6 (pagina di 313251 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/lecco/albo-pretorio : 6 (pagina di 313206 caratteri)
    - Rettifica nomine a tempo determinato a.s. 2026/27 personale docente di | ettifica-nomine-a-tempo-determinato-a-s-2026-27-personale-docente-di-scuola-dell-infanzia-
    - Surroghe nomine in ruolo ATA | https://www.mim.gov.it/web/lecco/-/surroghe-nomine-in-ruolo-ata-2
    - Personale ATA - Riepilogo nomine a tempo determinato - RETTIFICA/INTEG | v.it/web/lecco/-/personale-ata-riepilogo-nomine-a-tempo-determinato-rettifica-integrazione
@@ -5358,7 +5358,7 @@ Warning: TT: undefined function: 32
   turni letti=22 non letti=0 -> provincia completa
 -- LO Lodi --
 link da Orizzonte Scuola: 11
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/lodi/albo-pretorio : 16 (pagina di 305754 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/lodi/albo-pretorio : 16 (pagina di 305755 caratteri)
    - Decreto Rettifica parziale nomine 2 algoritmo | https://www.mim.gov.it/web/lodi/-/decreto-rettifica-parziale-nomine-2-algoritmo
    - Decreto pubblicazione elenco individuazione dei destinatari della prop | della-proposta-di-stipula-di-contratto-a-tempo-determinato-per-l-a-s-2026-2027-inseriti--1
    - Decreto rettifica sede di servizio assegnata alla docente CAMPAGNOL Lu | lla-docente-campagnol-lucia-individuata-con-turno-5-decreto-drlo-del-30-luglio2026-n-41552
@@ -5617,7 +5617,7 @@ Warning: TT: undefined function: 32
   turni letti=8 non letti=0 -> provincia completa
 -- MN Mantova --
 link da Orizzonte Scuola: 12
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/mantova/albo-pretorio : 73 (pagina di 383873 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/mantova/albo-pretorio : 73 (pagina di 383919 caratteri)
    - Nomine a tempo determinato da GPS – a.s. 26- 27- Esito conferimento no | ova/-/nomine-a-tempo-determinato-da-gps-a-s-26-27-esito-conferimento-nomine-xii-bollettino
    - Pubblicazione disponibilità per le operazioni di nomina da GPS a.s. 20 | https://www.mim.gov.it/web/mantova/-/pubblicazione-25-11-2026
    - Pubblicazione disponibilità per le operazioni di nomina da GPS a.s. 20 | web/mantova/-/pubblicazione-disponibilita-per-le-operazioni-di-nomina-da-gps-a-s-2026-2027
@@ -6210,7 +6210,7 @@ Warning: TT: undefined function: 21
   turni letti=8 non letti=1 -> da verificare
 -- SO Sondrio --
 link da Orizzonte Scuola: 12
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/sondrio/albo-pretorio : 57 (pagina di 347809 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/sondrio/albo-pretorio : 57 (pagina di 347763 caratteri)
    - Esito conferimento nomine a tempo determinato da GAE\GPS - Bollettino  | .it/web/sondrio/-/esito-conferimento-nomine-a-tempo-determinato-da-gae-gps-bollettino-n-14
    - Reclutamento del personale ATA per la copertura di posti vacanti e/o d | anti-e-o-disponibili-di-dsga-a-s-2026-2027-esito-vi-interpello-graduatoria-definitiva-e-as
    - Esito conferimento nomine da GAE\GPS - Bollettino n. 13 | https://www.mim.gov.it/web/sondrio/-/esito-conferimento-nomine-da-gae-gps-bollettino-n-13
@@ -6819,7 +6819,7 @@ Warning: TT: undefined function: 21
      testo: ollettino nomine n. 7 relativo agli esiti della procedura di conferimento degli incarichi a tempo determinato da GPS. - V
      testo:  Settembre Dicembre USR LOMBARDIA Varese Home Comunicazioni Bollettino nomine n. 7 relativo agli esiti della procedura di conferimento degli incarich
      testo: i a tempo determinato da GPS. Bollettino nomine n. 7 relativo agli esiti della procedura di conferimento degli incarich
-  pagina senza allegato riconoscibile (159232 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (159186 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: www.lombardia.istruzione.it(1)
   nessun PDF o foglio trovato in https://www.mim.gov.it/web/varese/-/bollettino-nomine-n-7-relativo-agli-esiti-della-procedura-di-conferimento-degli-incarichi-a-tempo-determinato-da-gps-
   prova con indirizzo alternativo: lla-procedura-di-conferimento-degli-incarichi-a-tempo-determinato-a-s-2026-2027- -> 2 allegati
@@ -7015,7 +7015,7 @@ Warning: TT: undefined function: 32
   turni letti=10 non letti=2 -> da verificare
 -- CB Campobasso --
 link da Orizzonte Scuola: 11
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/campobasso/albo-on-line : 3 (pagina di 66030 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/campobasso/albo-on-line : 3 (pagina di 66076 caratteri)
    - Conferimento nomine a tempo determinato su posti curriculari e di sost | -e-di-sostegno-del-personale-docente-gps-a-s-2026-2027-scuola-primaria-secondaria-di-i-gra
    - Conferimento nomine a tempo determinato su posti curriculari e di sost | -e-di-sostegno-del-personale-docente-gps-a-s-2026-2027-scuola-primaria-secondaria-di-i-e-i
    - Nomine a tempo determinato, bollettino “zero” e bollettino I, a.s. 202 | bollettino-zero-e-bollettino-i-a-s-2026-2027-riscontro-omnia-a-diffide-e-reclami-pervenuti
@@ -7061,7 +7061,7 @@ Warning: TT: undefined function: 21
      testo:  - a. s. 2026/2027 – Primaria – Secondaria di II Grado. III BOLLETTINO. - Campobasso - MIM WebFontConfig = { custom : { families : [ "titillium_black
      testo:  - a. s. 2026/2027 – Primaria – Secondaria di II Grado. III BOLLETTINO. Conferimento nomine a tempo determinato su posti curriculari e di sostegno de
      testo:  - a. s. 2026/2027 – Primaria – Secondaria di II Grado. III BOLLETTINO. Mercoledì, 23 settembre 2026 Consulta l'Albo on line Tag: nomine a tempo dete
-  pagina senza allegato riconoscibile (72945 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (72899 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: form.agid.gov.it(1), www.istruzione.it(1)
   nessun PDF o foglio trovato in https://www.mim.gov.it/web/campobasso/-/conferimento-nomine-a-tempo-determinato-su-posti-curriculari-e-di-sostegno-del-personale-docente-da-gps-a-s-2026-2027-primaria-secondaria-di-ii-grad-1
   prova con indirizzo alternativo: personale-docente-gps-a-s-2026-2027-scuola-secondaria-di-ii-grado-iv-bollettino- -> 3 allegati
@@ -7123,7 +7123,7 @@ Warning: TT: undefined function: 21
      testo: 2027 - Scuola Primaria, Secondaria di I e di II Grado - VII BOLLETTINO - Campobasso - MIM WebFontConfig = { custom : { families : [ "titillium_black"
      testo: 2027 - Scuola Primaria, Secondaria di I e di II Grado - VII BOLLETTINO Conferimento nomine a tempo determinato su posti curriculari e di sostegno del
      testo: 2027 - Scuola Primaria, Secondaria di I e di II Grado - VII BOLLETTINO Giovedì, 05 novembre 2026 Consulta l'Albo on line Tag: nomine a tempo determin
-  pagina senza allegato riconoscibile (72886 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (72932 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: form.agid.gov.it(1), www.istruzione.it(1)
   nessun PDF o foglio trovato in https://www.mim.gov.it/web/campobasso/-/conferimento-nomine-a-tempo-determinato-su-posti-curriculari-e-di-sostegno-del-personale-docente-gps-a-s-2026-2027-scuola-primaria-secondaria-di-i-e-1
   scartati 1 decreti (non sono bollettini)
@@ -7187,7 +7187,7 @@ Warning: TT: undefined function: 21
      testo: a.s. 2026/2027 - Scuola Primaria, Secondaria di I Grado - X BOLLETTINO - Campobasso - MIM WebFontConfig = { custom : { families : [ "titillium_black"
      testo: a.s. 2026/2027 - Scuola Primaria, Secondaria di I Grado - X BOLLETTINO Conferimento nomine a tempo determinato su posti curriculari e di sostegno del
      testo: a.s. 2026/2027 - Scuola Primaria, Secondaria di I Grado - X BOLLETTINO Venerdì, 27 novembre 2026 Consulta l'Albo on line Tag: nomine a tempo determin
-  pagina senza allegato riconoscibile (72833 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (72879 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: form.agid.gov.it(1), www.istruzione.it(1)
   nessun PDF o foglio trovato in https://www.mim.gov.it/web/campobasso/-/conferimento-nomine-a-tempo-determinato-su-posti-curriculari-e-di-sostegno-del-personale-docente-gps-a-s-2026-2027-scuola-primaria-secondaria-di-i-g-1
   scarico https://www.mim.gov.it/documents/10563525/0/Disponibilit%C3%A0_27_11_2026.pdf/f667fea4-5aa5-3c81-9ee9-86a88500cb0b?version=1.0&t=1795774180774
@@ -7296,7 +7296,7 @@ Warning: TT: undefined function: 21
   tengo i dati precedenti: turni letti ora=20, prima=21, pagine=28
 -- IS Isernia --
 link da Orizzonte Scuola: 8
-collegamenti dalla pagina elenco https://www.mim.gov.it/web/isernia/albo-on-line : 3 (pagina di 54389 caratteri)
+collegamenti dalla pagina elenco https://www.mim.gov.it/web/isernia/albo-on-line : 3 (pagina di 54435 caratteri)
    - Ottavo turno di nomina a.s. 2026/2027 | https://www.mim.gov.it/web/isernia/-/ottavo-turno-di-nomina-a-s-2026-2027
    - Settimo turno di nomine a.s. 2026/2027 | https://www.mim.gov.it/web/isernia/-/settimo-turno-di-nomine-a-s-2026-2027-1
    - Sesto Turno di nomina | https://www.mim.gov.it/web/isernia/-/sesto-turno-di-nomina-1
@@ -7312,7 +7312,7 @@ totale pagine da controllare: 11
        @ https://www.mim.gov.it/web/isernia/-/conferimento-nomine-a-tempo-determinato-su-posti-curriculari-e-posti-di-sostegno-de | Consulta la pubblicazione all'Albo Onlin
        @ /web/isernia/albo-on-line | Albo Online
      blocco anti-robot nel testo: false
-  pagina senza allegato riconoscibile (61090 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (61121 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: form.agid.gov.it(1), www.istruzione.it(1)
   nessun PDF o foglio trovato in https://www.mim.gov.it/web/isernia/-/conferimento-nomine-a-tempo-determinato-su-posti-curriculari-e-posti-di-sostegno-del-personale-docente-da-gae-e-da-gps-a-s-2026-2027-scuola-dell-infan
   prova con indirizzo alternativo: i-sostegno-del-personale-docente-da-gae-e-da-gps-a-s-2026-2027-scuola-dell-inf-2 -> 2 allegati
@@ -7367,7 +7367,7 @@ Warning: TT: undefined function: 21
        @ https://www.mim.gov.it/web/isernia/-/settimo-turno-di-nomine-a-s-2026-2027-1 | Consulta la pubblicaizone sull'Albo Onli
        @ /web/isernia/albo-on-line | Albo Online
      blocco anti-robot nel testo: false
-  pagina senza allegato riconoscibile (69958 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (69897 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: form.agid.gov.it(1), www.istruzione.it(1)
   nessun PDF o foglio trovato in https://www.mim.gov.it/web/isernia/-/bollettimo-settimo-turno-di-nomine-a-s-2026-2027
         browser: titolo pagina "Ottavo turno di nomina a.s. 2026/2027 - Isernia - MIM"
@@ -7381,7 +7381,7 @@ Warning: TT: undefined function: 21
        @ /web/isernia/albo-on-line | ALBO ONLINE
        @ /web/isernia/albo-on-line | Albo Online
      blocco anti-robot nel testo: false
-  pagina senza allegato riconoscibile (78129 caratteri); collegamenti a documenti: nessuno
+  pagina senza allegato riconoscibile (78114 caratteri); collegamenti a documenti: nessuno
      siti esterni nella pagina: redazione.mim.gov.it(1), form.agid.gov.it(1), www.istruzione.it(1)
   nessun PDF o foglio trovato in https://www.mim.gov.it/web/isernia/home/-/asset_publisher/DnEojr1j7FLw/content/ottavo-turno-di-nomina-a-s-2026-2027-1?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_DnEojr1j7FLw_redirect=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fisernia%2Fhome%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_DnEojr1j7FLw%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_DnEojr1j7FLw_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_DnEojr1j7FLw_assetEntryId%3D11476159
   scarico https://www.mim.gov.it/documents/10591991/10597831/nota+di+pubblicazione+ottavo+turno+incarichi+TD_.pdf/22e0baa2-27aa-7774-df55-ce152d669b61?version=1.0&t=1794828005264
@@ -8448,7 +8448,7 @@ ricerca automatica file su https://padova.istruzioneveneto.gov.it -> 32 file
 totale pagine da controllare: 52
   scartati 1 decreti (non sono bollettini)
   scarico https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-I-turno-supplenze.pdf
-    righe scartate (testo oscurato): xxxxx xxxxxxxxxxxx xxxxxxxxxxxx 156.47999925:GPS xxxxxxxxxxxx 189.86352015815328:113 44.5 xxxxxxxxxxxx xxxxxxxxxxxx // xxxxxx xxxxxx xxxxxxxx xxxxxxxxx GPS F2 100 52 PDIS018003 xxxxxx xxxxxxxx xxx // xxxxxx xxxxx xxxxxx GPS F2 161 24 PDIS00200D xxxxxx "A. xxxxxxxxx A020 - xxxx | xxxxx xxxxxxxxxxxx xxxxxxxxxxxx 156.47999925:GPS xxxxxxxxxxxx 189.86352015815328:112 67.5 xxxxxxxxxxxx xxxxxxxxxxxx // xxxxxx xxxxxxxx xxxxxxx GPS F1 86 83 PDIS02700T xxxxxx xxxx xxxxxxxxxxxx A046 // xxxxxx xxxxxxxx xxxxx GPS F1 126 59 PDIS02100V xxx xxx xxxxxxx - xxxxx DI xxx | xxxxx xxxxxxxxxxxx xxxxxxxxxxxx 156.47999925:GPS xxxxxxxxxxxx 189.86352015815328:169 73.5 xxxxxxxxxxxx xxxxxxxxxxxx // xxxxxx xxxxxxxxx xxxxxxx GPS F2 123 89 PDMM861016 xxxxxxxxxx A060 - xxxxxxxxx // xxxxxx xxxxxxx xxxxxxx GPS F1 1 104 PDIS02800N xxxxxx xxxxxxxxx - xxxxxx A062 | xxxxx 52.08000150000001:DI xxxxxx xxxxxxxxxxxx 156.47999925:GPS xxxxxxxxxxxx 189.86352015815328:637 50.5 xxxxxxxxxxxx xxxxxxxxxxxx // xxxxxx DI xxxxxxxx xxxxxxxx GPS F1 282 129 PDAA828009 xx xxxxxxxx S xxxxxx L. // xxxxxx xxxxx xxxxxx xxxxxxxx GPS F1 716 28 PDAA84700P xx xxxxxxx xxxxxxxx xxx
+    righe scartate (testo oscurato): xxxxxxx@52 xxxxxx@98 GPS@156 F2@177 113 44.5@190 PDRI070515@254 xxxxxxxx "E. xxxxxxxxx xxxxxx@289 A020 - xxxxxx@414 spezzone xx 30/6@578 11.0@618 POSTO xxxxxx xxxxxx COMUNE@642 NORMALE@730 28/08/2026@760 | xxxxxxx@52 xxxxxxxx@98 GPS@156 F1@177 112 67.5@190 PDRI070515@254 xxxxxxxx "E. xxxxxxxxx xxxxxx@289 A046 - xxxxxxx xxxxxxxxxxxx@414 spezzone xx 30/6@578 8.0@618 POSTO xxxxxx xxxxxx COMUNE@642 NORMALE@730 28/08/2026@760 | xxxxx@52 xxxxxxxx@98 GPS@156 F2@177 169 73.5@190 PDMM846014@254 xxxxxxxxx xxxx xxxxxxx@289 A060 - xxxxxxxxxx xxxxx SCUOLA xxxxxxxxxx DI I xxxxx@414 spezzone xx 30/6@578 8.0@618 POSTO xxxxxx xxxxxxx COMUNE@642 NORMALE@730 28/08/2026@760 | DI xxxxxx@52 xxxxxxx@98 GPS@156 F1@177 637 50.5@190 PDAA89600X@254 xx DI xxxxxxxxxx@289 AAAA - xxxxxxxxxxxx SCUOLA xxxxxxxx@414 spezzone xx 30/6@578 19.0@618 POSTO xxxxxx xxxxxxx COMUNE@642 COMUNE@730 28/08/2026@760
     fasce GPS: F1=810 F2=276
     classi GPS (classe:fascia=righe): A002:F1=2 A005:F2=2 A008:F1=2 A008:F2=1 A009:F1=4 A010:F2=1 A011:F1=10 A011:F2=1 A013:F1=4 A014:F1=3 A014:F2=2 A015:F1=3 A016:F2=1 A018:F1=6 A019:F1=8 A020:F1=2 A020:F2=4 A021:F1=5 A023:F1=2 A023:F2=6 A026:F1=17 A027:F1=12 A027:F2=2 A028:F1=23 A028:F2=1 A031:F2=2 A034:F1=5 A034:F2=2 A036:F2=1 A037:F1=3 A037:F2=5 A040:F1=4 A040:F2=11 A041:F1=1 A041:F2=14 A042:F2=6 A045:F1=14 A046:F1=17 A047:F1=7 A050:F1=14 A051:F1=3 A051:F2=5 A053:F2=1 A054:F1=3 A054:F2=1 A060:F1=8 A060:F2=4 A062:F1=1 A063:F2=1 A065:F1=1 A066:F2=1 AA55:F1=1 AAAA:F1=11 AAAA:F2=2 AC56:F2=2 ADAA:F1=6 ADAA:F2=13 ADEE:F1=4 ADEE:F2=49 ADMM:F1=92 ADMM:F2=17 ADSS:F1=152 AH56:F2=1 AI55:F1=1 AI56:F1=2 AI56:F2=1 AJ55:F1=1 AJ56:F1=1 AL56:F1=1 AM01:F1=12 AM12:F1=47 AM2A:F1=5 AM2A:F2=3 AM2B:F1=12 AM2B:F2=1 AM2C:F1=8 AM2C:F2=1 AM2D:F1=1 AM2D:F2=2 AM30:F1=8 AM30:F2=1 AM48:F1=12 AM55:F1=1 AM56:F1=1 AM56:F2=1 AN56:F2=1 AS01:F1=3 AS01:F2=1 AS12:F1=17 AS2A:F1=6 AS2A:F2=2 AS2B:F1=31 AS2C:F1=8 AS2D:F1=8 AS2E:F2=1 AS2I:F1=1 AS48:F1=7 B003:F1=3 B003:F2=2 B005:F2=1 B006:F1=1 B006:F2=1 B011:F1=4 B011:F2=1 B012:F1=3 B012:F2=2 B014:F1=7 B015:F1=4 B015:F2=7 B016:F1=3 B017:F1=12 B017:F2=4 B018:F1=1 B019:F1=2 B021:F1=1 B022:F2=1 B023:F1=3 B026:F2=1 BA02:F2=2 BB02:F1=1 BB02:F2=1 BC02:F1=1 BD02:F2=2 BE02:F2=1 EEEE:F1=115 EEEE:F2=14 EEEM:F2=32 EEIL:F1=5 EEIL:F2=1 PPPP:F2=29
     ok [turno]: calibrato=true righe GPS=1086 scartate=60
@@ -8564,7 +8564,8 @@ Warning: TT: undefined function: 21
     OCR: nessuna pagina scansionata nel documento
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-  documento di tipo decreto, non è un bollettino: ignoro it/wp-content/uploads/2026/11/Bollettino-XXII-turno-GPS-27.11.2026.pdf
+    fasce GPS: F1=0 F2=0
+    ok [turno]: calibrato=false righe GPS=0 scartate=0
   stesso documento già trovato in questo giro, salto: https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XXI-turno-GPS-24.11.2026.pdf
   tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: .it/wp-content/uploads/2026/11/Bollettino-XXI-turno-GPS-24.11.2026.pdf
   scarico https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XXI-turno-GPS-23.11.2026.pdf
@@ -8641,10 +8642,11 @@ Warning: TT: undefined function: 21
   nessun PDF utilizzabile in https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-Restituzione-aggregazioni-dopo-I-turno.pdf
   turno 6 non trovato, ma ci sono bollettini senza numero nel periodo: non lo conto
   turno 18 non trovato, ma ci sono bollettini senza numero nel periodo: non lo conto
-  non leggibili che pesano sulle strisce (2):
+  non leggibili che pesano sulle strisce (3):
      · 2026-08-28  ps://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-I-turno-supplenze.pdf
+     · 2026-11-27  ova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XXII-turno-GPS-27.11.2026.pdf
      · 2026-11-29  ioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-Restituzione-aggregazioni-dopo-I-turno.pdf
-  turni letti=27 non letti=2 -> da verificare
+  turni letti=27 non letti=3 -> da verificare
 -- PO Prato --
 link da Orizzonte Scuola: 17
 ricerca automatica file su https://www.ufficioscolasticoprovinciale.prato.it -> 21 file
@@ -8807,7 +8809,7 @@ totale pagine da controllare: 60
     ok [turno]: calibrato=true righe GPS=476 scartate=0
   scartati 1 allegati generici (contatti, organigramma...)
      x sandria-asti/wp-content/uploads/sites/3/2026/09/AL_ChiarimentiNomineGPS-as26_27-signed.pdf
-  pagina senza allegato riconoscibile (137357 caratteri); collegamenti a documenti: 
+  pagina senza allegato riconoscibile (137602 caratteri); collegamenti a documenti: 
      ~ ionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/AL_ChiarimentiNomineGPS-as26_27-signed.pdf
      siti esterni nella pagina: purl.org(2), old.alessandria.istruzionepiemonte.it(1), old.asti.istruzionepiemonte.it(1), it.wordpress.org(1), bit.ly(1), www.agid.gov.it(1)
   non sembra un bollettino, ignoro: https://www.istruzionepiemonte.it/alessandria-asti/avviso-chiarimenti-nomine-gps/
@@ -9061,7 +9063,8 @@ Warning: TT: invalid function id: 136
   turni letti=20 non letti=1 -> da verificare
 -- AT Asti --
 link da Orizzonte Scuola: 15
-totale pagine da controllare: 17
+ricerca automatica file su https://www.istruzionepiemonte.it/alessandria-asti -> 41 file
+totale pagine da controllare: 56
   scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/08/Bollettino_TotaleNomine-2.xlsx
   data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-08-28
     fasce GPS: F1=319 F2=125
@@ -9240,13 +9243,144 @@ Warning: TT: invalid function id: 136
     nessuna riga GPS, ma 1 righe di altri tipi (GUI/GAE): bollettino letto, senza nomine GPS
     fasce GPS: F1=0 F2=0
     ok [turno]: calibrato=true righe GPS=0 scartate=0
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-4.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: tent/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-4.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-3.xlsx
+  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-11-24
+    fasce GPS: F1=0 F2=1
+    classi GPS (classe:fascia=righe): A028:F2=1
+    ok [turno]: calibrato=true righe GPS=1 scartate=0
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-2.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: tent/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-2.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-4.xlsx
+    ufficio condiviso: tenute 0 righe su 2
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-4.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-3.xlsx
+    ufficio condiviso: tenute 0 righe su 2
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-3.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-2.xlsx
+    ufficio condiviso: tenute 0 righe su 1
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-2.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-1.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: tent/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-1.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-1.xlsx
+    ufficio condiviso: tenute 0 righe su 1
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine-1.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine.xlsx
+    ufficio condiviso: tenute 0 righe su 2
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: a-asti/wp-content/uploads/sites/3/2026/11/Bollettino_TotaleNomine.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: ontent/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-11.xlsx
+    ufficio condiviso: tenute 0 righe su 3
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: sti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-11.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Definitivo_Bollettino_TotaleNomine-1.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: tent/uploads/sites/3/2026/10/Definitivo_Bollettino_TotaleNomine-1.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-9.xlsx
+    ufficio condiviso: tenute 0 righe su 7
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-9.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-8.xlsx
+    ufficio condiviso: tenute 0 righe su 7
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-8.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-7.xlsx
+    ufficio condiviso: tenute 0 righe su 26
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-7.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-6.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-6.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Definitivo_Bollettino_TotaleNomine.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: ontent/uploads/sites/3/2026/10/Definitivo_Bollettino_TotaleNomine.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-5.xlsx
+  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-10-13
+    nessuna riga GPS, ma 13 righe di altri tipi (GUI/GAE): bollettino letto, senza nomine GPS
+    fasce GPS: F1=0 F2=0
+    ok [turno]: calibrato=true righe GPS=0 scartate=0
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-4.xlsx
+    ufficio condiviso: tenute 0 righe su 1
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-4.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-3.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-3.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-2.xlsx
+    ufficio condiviso: tenute 0 righe su 1
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-2.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-1.xlsx
+    ufficio condiviso: tenute 0 righe su 1
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine-1.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine.xlsx
+    ufficio condiviso: tenute 0 righe su 3
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: a-asti/wp-content/uploads/sites/3/2026/10/Bollettino_TotaleNomine.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-11.xlsx
+    ufficio condiviso: tenute 0 righe su 5
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: sti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-11.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-10.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: sti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-10.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-9.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-9.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-8.xlsx
+    ufficio condiviso: tenute 0 righe su 5
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-8.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-7.xlsx
+    ufficio condiviso: tenute 0 righe su 11
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-7.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-6.xlsx
+  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-09-22
+    fasce GPS: F1=0 F2=2
+    classi GPS (classe:fascia=righe): A060:F2=1 AS2B:F2=1
+    ok [turno]: calibrato=true righe GPS=2 scartate=0
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-5.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-5.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-4.xlsx
+    ufficio condiviso: tenute 0 righe su 7
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-4.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-3.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-3.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/AL-Bollettino_TotaleNomine-.xlsx
+    ufficio condiviso: tenute 0 righe su 12
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: ti/wp-content/uploads/sites/3/2026/09/AL-Bollettino_TotaleNomine-.xlsx
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-2.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-2.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-1.xlsx
+    ufficio condiviso: tenute 0 righe su 82
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/09/Bollettino_TotaleNomine-1.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/08/bollettinoDefinitivo_-GPS_1-TURNO.zip
+      zip: 40 file (pdf/xlsx/csv), righe lette=520
+    ufficio condiviso: tenute 0 righe su 520
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: -content/uploads/sites/3/2026/08/bollettinoDefinitivo_-GPS_1-TURNO.zip
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/08/bollettinoDefinitivo-Continuita-28.08.2026.zip
+      zip: 5 file (pdf/xlsx/csv), righe lette=802
+    ufficio condiviso: tenute 0 righe su 802
+    documento di un'altra provincia: salto
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: uploads/sites/3/2026/08/bollettinoDefinitivo-Continuita-28.08.2026.zip
+  stesso documento già trovato in questo giro, salto: https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/08/Bollettino_TotaleNomine-2.xlsx
+  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: asti/wp-content/uploads/sites/3/2026/08/Bollettino_TotaleNomine-2.xlsx
+  scarico https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/08/Bollettino_TotaleNomine-1.xlsx
+  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-08-27
+    fasce GPS: F1=124 F2=45
+    classi GPS (classe:fascia=righe): ADAA:F1=3 ADAA:F2=4 ADEE:F1=1 ADEE:F2=22 ADMM:F1=36 ADMM:F2=13 ADSS:F1=84 ADSS:F2=6
+    ok [turno]: calibrato=true righe GPS=169 scartate=0
   turno 2 non trovato, ma ci sono bollettini senza numero nel periodo: non lo conto
   turno 12 non trovato, ma ci sono bollettini senza numero nel periodo: non lo conto
-  TURNO MANCANTE: 16
-  non leggibili che pesano sulle strisce (1):
-     · 2026-11-27  turno mancante 16 (prima del 17)
-  turni letti=16 non letti=1 -> da verificare
-  tengo i dati precedenti: turni letti ora=16, prima=20, pagine=17
+  turno 16 non trovato, ma ci sono bollettini senza numero nel periodo: non lo conto
+  turni letti=20 non letti=0 -> provincia completa
 -- EN Enna --
 link da Orizzonte Scuola: 12
 totale pagine da controllare: 12
@@ -9484,9 +9618,9 @@ totale pagine da controllare: 18
 Call log:
   - navigating to "https://www.uspmc.sinp.net/documen
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: stato 404, 142724 caratteri -> non valida
+      via web.archive.org: stato 404, 142725 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
+      via allorigins: stato 522, 7256 caratteri -> non valida
         titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-1/ -> nessuna via ha dato una risposta valida per /documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-1/
@@ -9496,16 +9630,17 @@ Call log:
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: stato 404, 142676 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
-        titolo pagina: allorigins.win | 522: Connection timed out
+      via allorigins: stato 408, 24 caratteri -> non valida
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/rettifica-gps-macerata-2026-2028/ -> nessuna via ha dato una risposta valida per w.uspmc.sinp.net/documenti-uspmc-cms/rettifica-gps-macerata-2026-2028/
       via diretto: errore fetch failed
         diagnosi: fetch failed
-      via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
+      via browser: errore page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.uspmc.sinp.net/documen
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: errore fetch failed
-      via allorigins: stato 522, 7260 caratteri -> non valida
+      via allorigins: stato 522, 7256 caratteri -> non valida
         titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-2/ -> nessuna via ha dato una risposta valida per /documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-2/
@@ -9513,10 +9648,10 @@ Call log:
         diagnosi: fetch failed
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: stato 404, 142715 caratteri -> non valida
+      via web.archive.org: stato 404, 142716 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 520, 7364 caratteri -> non valida
-        titolo pagina: allorigins.win | 520: Web server is returning an unknown error
+      via allorigins: stato 522, 7256 caratteri -> non valida
+        titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-turno-1-rettifiche/ -> nessuna via ha dato una risposta valida per net/documenti-uspmc-cms/nomine-a-tempo-determinato-turno-1-rettifiche/
       via diretto: errore fetch failed
@@ -9527,8 +9662,7 @@ Call log:
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: stato 404, 142715 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
-        titolo pagina: allorigins.win | 522: Connection timed out
+      via allorigins: stato 408, 24 caratteri -> non valida
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-turno-2-rettifiche/ -> nessuna via ha dato una risposta valida per net/documenti-uspmc-cms/nomine-a-tempo-determinato-turno-2-rettifiche/
       via diretto: errore fetch failed
@@ -9536,7 +9670,7 @@ Call log:
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: errore fetch failed
-      via allorigins: stato 522, 7260 caratteri -> non valida
+      via allorigins: stato 522, 7256 caratteri -> non valida
         titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-turno-2-ulteriore-rettifica/ -> nessuna via ha dato una risposta valida per enti-uspmc-cms/nomine-a-tempo-determinato-turno-2-ulteriore-rettifica/
@@ -9553,10 +9687,9 @@ Call log:
         diagnosi: fetch failed
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: stato 404, 142724 caratteri -> non valida
+      via web.archive.org: stato 404, 142725 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 500, 177 caratteri -> non valida
-        titolo pagina: 500 Internal Server Error
+      via allorigins: stato 408, 24 caratteri -> non valida
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-5/ -> nessuna via ha dato una risposta valida per /documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-5/
       via diretto: errore fetch failed
@@ -9565,8 +9698,7 @@ Call log:
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: stato 404, 142724 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
-        titolo pagina: allorigins.win | 522: Connection timed out
+      via allorigins: stato 408, 24 caratteri -> non valida
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-6/ -> nessuna via ha dato una risposta valida per /documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-6/
       via diretto: errore fetch failed
@@ -9574,7 +9706,7 @@ Call log:
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: errore fetch failed
-      via allorigins: stato 522, 7260 caratteri -> non valida
+      via allorigins: stato 522, 7256 caratteri -> non valida
         titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-7/ -> nessuna via ha dato una risposta valida per /documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-7/
@@ -9582,9 +9714,9 @@ Call log:
         diagnosi: fetch failed
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: stato 404, 142724 caratteri -> non valida
+      via web.archive.org: stato 404, 142725 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
+      via allorigins: stato 522, 7256 caratteri -> non valida
         titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-8/ -> nessuna via ha dato una risposta valida per /documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-8/
@@ -9592,10 +9724,9 @@ Call log:
         diagnosi: fetch failed
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: stato 404, 142724 caratteri -> non valida
+      via web.archive.org: stato 404, 142725 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
-        titolo pagina: allorigins.win | 522: Connection timed out
+      via allorigins: stato 408, 24 caratteri -> non valida
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-9/ -> nessuna via ha dato una risposta valida per /documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-9/
       via diretto: errore fetch failed
@@ -9611,27 +9742,28 @@ Call log:
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: errore fetch failed
-      via allorigins: stato 522, 7260 caratteri -> non valida
-        titolo pagina: allorigins.win | 522: Connection timed out
+      via allorigins: stato 500, 177 caratteri -> non valida
+        titolo pagina: 500 Internal Server Error
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-11/ -> nessuna via ha dato una risposta valida per documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-11/
       via diretto: errore fetch failed
         diagnosi: fetch failed
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: stato 404, 142728 caratteri -> non valida
+      via web.archive.org: stato 404, 142727 caratteri -> non valida
         titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
-        titolo pagina: allorigins.win | 522: Connection timed out
+      via allorigins: stato 408, 24 caratteri -> non valida
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-12/ -> nessuna via ha dato una risposta valida per documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-12/
       via diretto: errore fetch failed
         diagnosi: fetch failed
-      via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
+      via browser: errore page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.uspmc.sinp.net/documen
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: stato 404, 142727 caratteri -> non valida
-        titolo pagina: Wayback Machine
-      via allorigins: stato 522, 7260 caratteri -> non valida
+      via web.archive.org: stato 429, 1867 caratteri -> non valida
+        titolo pagina: 429 Too Many Requests
+      via allorigins: stato 522, 7256 caratteri -> non valida
         titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-13/ -> nessuna via ha dato una risposta valida per documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-13/
@@ -9640,16 +9772,17 @@ Call log:
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
       via web.archive.org: errore fetch failed
-      via allorigins: stato 522, 7260 caratteri -> non valida
-        titolo pagina: allorigins.win | 522: Connection timed out
+      via allorigins: stato 502, 6423 caratteri -> non valida
+        titolo pagina: allorigins.win | 502: Bad gateway
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-14/ -> nessuna via ha dato una risposta valida per documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-14/
       via diretto: errore fetch failed
         diagnosi: fetch failed
       via browser: errore page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-
       via r.jina.ai: stato 422, 197 caratteri -> non valida
-      via web.archive.org: errore fetch failed
-      via allorigins: stato 522, 7260 caratteri -> non valida
+      via web.archive.org: stato 404, 142727 caratteri -> non valida
+        titolo pagina: Wayback Machine
+      via allorigins: stato 522, 7256 caratteri -> non valida
         titolo pagina: allorigins.win | 522: Connection timed out
       via corsproxy: stato 403, 322 caratteri -> non valida
   errore su https://www.uspmc.sinp.net/documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-15/ -> nessuna via ha dato una risposta valida per documenti-uspmc-cms/nomine-a-tempo-determinato-a-s-2026-2027_turno-15/
@@ -9738,20 +9871,18 @@ Warning: TT: undefined function: 21
   documento di tipo decreto, non è un bollettino: ignoro ioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1650
       via diretto: stato 200, 57345 caratteri -> OK
   scarico https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1653
-    documento non leggibile: https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1653 HTTP 509 su https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1653
+    collegamento di condivisione (www.istruzioneimperia.gov.it/pvw2/app/default/tools.php): tipo pdf, 67855 byte, righe lette=0
+    righe scartate (testo oscurato): A028 - xxxxxxxxxx E xxxxxxx GPS F2 IMMM81801B xxxxxxxxxxx xxxxxxxxxxxx SPEZZONE 9.0 INTERNA NORMALE xxxxxxxxxxx xxxxx | A060 - xxxxxxxxxx xxxxx SCUOLA xxxxxxxxxx DI I xxxxx GPS F2 IMMM81703N xxxxxxxxx xxxxxxxxxxx xxxxxxx SPEZZONE 8.0 INTERNA NORMALE xxxxxxxxx xxxxxxxxxx | B011 - xxxxxxxxxx DI xxxxxxx E xxxxxxxxxx xxxxxxx GPS F2 IMIS00400L xxxxxxxxxx - xxxxxxxxxx SPEZZONE 11.0 INTERNA NORMALE xxxxxxxx xxxxx | EEEE - xxxxxxxxxxxx SCUOLA xxxxxxxx GPS F1 IMEE82004G xxxxxxxxxxxx xxxx xx xxxxxxx xxxxx xxxxxxxxx xxxxxxxxxx INTERNA COMUNE xxxxxxx xxxxxx
   scarico https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1652
     documento non leggibile: https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1652 HTTP 509 su https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1652
-  nessun PDF utilizzabile in https://www.istruzioneimperia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps--as-2026-27--vii-turno
+    fasce GPS: F1=0 F2=0
+    ok [turno]: calibrato=true righe GPS=0 scartate=4
       via diretto: stato 200, 57296 caratteri -> OK
   scarico https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1656
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-    collegamento di condivisione (www.istruzioneimperia.gov.it/pvw2/app/default/tools.php): tipo pdf, 394128 byte, righe lette=0
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
+    documento non leggibile: https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1656 HTTP 509 su https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1656
   scarico https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1655
     documento non leggibile: https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1655 HTTP 509 su https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1655
-  documento di tipo decreto, non è un bollettino: ignoro ioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1656
+  nessun PDF utilizzabile in https://www.istruzioneimperia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps--as-2026-27--ix-turno
       via diretto: stato 200, 57288 caratteri -> OK
   scarico https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1658
     documento non leggibile: https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1658 HTTP 509 su https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1658
@@ -9779,33 +9910,33 @@ Warning: TT: undefined function: 21
   TURNO MANCANTE: 3
   TURNO MANCANTE: 6
   TURNO MANCANTE: 7
-  TURNO MANCANTE: 9
   non leggibili che pesano sulle strisce (12):
      · 2026-11-29  https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1626
      · 2026-11-29  https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1638
      · 2026-11-29  https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1644
-     · 2026-11-29  ria.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps--as-2026-27--vii-turno
+     · 2026-11-29  https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1653
+     · 2026-11-29  eria.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps--as-2026-27--ix-turno
      · 2026-11-29  mperia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps-as-2026-27--x-turno
      · 2026-11-29  peria.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps-as-2026-27--xi-turno
      · 2026-11-29  https://www.istruzioneimperia.gov.it/pagine/pubblicazione-gps-as-2026-27---xii-turno
      · 2026-11-29  ia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps--as-2026-27--xiii-turno
      · 2026-11-29  turno mancante 3 (prima del 4)
-     · 9999  turno mancante 6 (prima del 8)
-     · 9999  turno mancante 7 (prima del 8)
-     · 9999  turno mancante 9 (prima del 10)
+     · 2026-11-29  turno mancante 6 (prima del 8)
+     · 2026-11-29  turno mancante 7 (prima del 8)
   turni letti=0 non letti=12 -> da verificare
 -- SP La Spezia --
 link da Orizzonte Scuola: 13
 totale pagine da controllare: 14
       via diretto: stato 200, 111213 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1464
-    documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1464 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1464
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo pdf, 346345 byte, righe lette=0
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1463
-    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo xlsx, 83521 byte, righe lette=485
-  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-08-31
-    fasce GPS: F1=204 F2=112
-    classi GPS (classe:fascia=righe): A007:F1=1 A008:F2=2 A009:F2=1 A010:F1=1 A011:F1=2 A011:F2=2 A013:F1=2 A016:F2=1 A019:F1=1 A020:F1=1 A020:F2=2 A021:F1=3 A023:F2=2 A026:F1=2 A026:F2=4 A027:F1=2 A027:F2=5 A028:F1=3 A028:F2=2 A031:F2=1 A034:F1=2 A037:F1=2 A037:F2=1 A040:F1=1 A040:F2=1 A041:F1=1 A041:F2=3 A042:F1=1 A042:F2=4 A044:F2=1 A046:F1=1 A050:F1=3 A050:F2=3 A051:F2=2 A053:F1=1 A060:F1=1 A060:F2=2 AAAA:F1=7 AB55:F1=1 ADAA:F1=7 ADAA:F2=14 ADEE:F1=13 ADEE:F2=21 ADMM:F1=20 ADMM:F2=5 ADSS:F1=48 ADSS:F2=1 AJ55:F1=1 AJ56:F2=1 AM01:F1=3 AM12:F1=9 AM2A:F1=2 AM2A:F2=2 AM2B:F1=4 AM2C:F2=1 AM30:F1=1 AM30:F2=1 AM48:F1=4 AM55:F2=1 AM56:F1=2 AO55:F1=1 AO55:F2=1 AP55:F1=1 AS01:F1=1 AS12:F1=7 AS12:F2=1 AS23:F2=2 AS2B:F1=2 AS2B:F2=1 AS2I:F2=1 AS48:F1=3 B003:F2=1 B006:F2=1 B011:F2=2 B012:F1=1 B020:F2=1 B022:F2=1 B023:F2=1 B025:F2=1 BA02:F2=1 EEEE:F1=35 EEEM:F2=11
-    ok [turno]: calibrato=true righe GPS=316 scartate=0
+    documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1463 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1463
+  documento di tipo decreto, non è un bollettino: ignoro onelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1464
       via diretto: stato 200, 109459 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1467
     documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1467 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1467
@@ -9850,17 +9981,21 @@ Warning: TT: undefined function: 21
   documento di tipo decreto, non è un bollettino: ignoro onelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1515
       via diretto: stato 200, 111214 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1518
-    documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1518 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1518
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo pdf, 348319 byte, righe lette=0
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1517
     documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1517 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1517
-  nessun PDF utilizzabile in https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---iv-turno-18092026--
+  documento di tipo decreto, non è un bollettino: ignoro onelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1518
       via diretto: stato 200, 111241 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1524
     documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1524 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1524
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1523
     documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1523 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1523
   nessun PDF utilizzabile in https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---v-turno-21092026---
-      via diretto: stato 200, 111212 caratteri -> OK
+      via diretto: stato 200, 111213 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1530
     documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1530 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1530
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1529
@@ -9868,31 +10003,23 @@ Warning: TT: undefined function: 21
   nessun PDF utilizzabile in https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---vi-turno-02102026----
       via diretto: stato 200, 111228 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1535
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo pdf, 353162 byte, righe lette=0
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
+    documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1535 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1535
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1534
     documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1534 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1534
-  documento di tipo decreto, non è un bollettino: ignoro onelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1535
+  nessun PDF utilizzabile in https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---vii-turno-07102026-
+      via diretto: stato 200, 111163 caratteri -> OK
+  scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1539
+    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo xlsx, 12944 byte, righe lette=3
+  scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1538
+    documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1538 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1538
+    nessuna riga GPS, ma 3 righe di altri tipi (GUI/GAE): bollettino letto, senza nomine GPS
+    fasce GPS: F1=0 F2=0
+    ok [turno]: calibrato=true righe GPS=0 scartate=0
       via diretto: errore HTTP 509 su https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-suppl
         diagnosi blocco: stato 509, server "nginx/1.30.7", 0 caratteri
         browser: titolo pagina ""
       via browser: stato 200, 39 caratteri -> non valida
-      via r.jina.ai: stato 200, 106419 caratteri -> OK
-  scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1539
-    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo xlsx, 12944 byte, righe lette=3
-  scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1538
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo pdf, 358204 byte, righe lette=0
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-    nessuna riga GPS, ma 3 righe di altri tipi (GUI/GAE): bollettino letto, senza nomine GPS
-    fasce GPS: F1=0 F2=0
-    ok [turno]: calibrato=true righe GPS=0 scartate=0
-      via diretto: stato 200, 111201 caratteri -> OK
+      via r.jina.ai: stato 200, 106429 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1542
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -9912,23 +10039,42 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1575
-    documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1575 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1575
-  documento di tipo decreto, non è un bollettino: ignoro onelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1576
+    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo xlsx, 11280 byte, righe lette=1
+    fasce GPS: F1=1 F2=0
+    classi GPS (classe:fascia=righe): AAAA:F1=1
+    ok [turno]: calibrato=true righe GPS=1 scartate=0
       via diretto: stato 200, 111197 caratteri -> OK
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1579
-    documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1579 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1579
+Warning: getHexString - ignoring invalid character: 42
+Warning: getHexString - ignoring invalid character: 170
+Warning: getHexString - ignoring invalid character: 155
+Warning: getHexString - ignoring invalid character: 164
+Warning: getHexString - ignoring invalid character: 85
+Warning: getHexString - ignoring additional invalid characters.
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+    collegamento di condivisione (www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php): tipo pdf, 360696 byte, righe lette=0
+Warning: getHexString - ignoring invalid character: 42
+Warning: getHexString - ignoring invalid character: 170
+Warning: getHexString - ignoring invalid character: 155
+Warning: getHexString - ignoring invalid character: 164
+Warning: getHexString - ignoring invalid character: 85
+Warning: getHexString - ignoring additional invalid characters.
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
   scarico https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1578
     documento non leggibile: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1578 HTTP 509 su https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1578
-  nessun PDF utilizzabile in https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---xi-turno-17112026-
+  documento di tipo decreto, non è un bollettino: ignoro onelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1579
   stesso documento già trovato in questo giro, salto: https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1541
   tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: onelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1541
   TURNO MANCANTE: 4
+  TURNO MANCANTE: 5
   non leggibili che pesano sulle strisce (5):
      · 2026-10-02  ia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---vi-turno-02102026----
-     · 2026-11-17  pezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---xi-turno-17112026-
-     · 2026-09-18  ezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---iv-turno-18092026--
+     · 2026-10-07  ezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---vii-turno-07102026-
      · 2026-09-21  ezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---v-turno-21092026---
-     · 9999  turno mancante 4 (prima del 5)
+     · 9999  turno mancante 4 (prima del 6)
+     · 9999  turno mancante 5 (prima del 6)
   turni letti=5 non letti=5 -> da verificare
   tengo i dati precedenti: turni letti ora=5, prima=12, pagine=14
 -- SV Savona --
@@ -9951,18 +10097,16 @@ totale pagine da controllare: 15
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1750
     documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1750 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1750
   nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-1-2
-      via diretto: errore HTTP 509 su https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-2-
-        diagnosi blocco: stato 509, server "nginx/1.30.7", 0 caratteri
-        browser: titolo pagina ""
-      via browser: stato 200, 39 caratteri -> non valida
-      via r.jina.ai: stato 200, 149913 caratteri -> OK
+      via diretto: stato 200, 159594 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1755
-    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo xlsx, 16076 byte, righe lette=34
-  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-09-17
-    fasce GPS: F1=3 F2=23
-    classi GPS (classe:fascia=righe): A011:F2=1 A018:F2=1 A019:F1=1 A026:F2=1 A028:F2=1 A037:F2=1 A045:F2=1 A046:F2=1 A047:F2=1 A060:F2=1 AAAA:F1=1 AM01:F2=1 AM12:F2=1 AM2A:F2=1 AM2B:F2=1 AM30:F2=1 B006:F2=1 B014:F2=1 B015:F2=2 B016:F2=2 EEEE:F1=1 EEEE:F2=2 EEEM:F2=1
-    ok [turno]: calibrato=true righe GPS=26 scartate=0
-      via diretto: stato 200, 159755 caratteri -> OK
+    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1755 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1755
+  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1754
+    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1754 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1754
+  nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-2-
+      via diretto: errore HTTP 509 su https://www.istruzionesavona.gov.it/pagine/decreto-rettifica-termine-incarico-personale-
+        diagnosi blocco: stato 509, server "nginx/1.30.7", 0 caratteri
+        browser: titolo pagina "Decreto rettifica termine incarico personale docente I e II Grado | Ufficio III "
+      via browser: stato 200, 175816 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1758
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -9987,10 +10131,17 @@ Warning: TT: undefined function: 21
     ok [turno]: calibrato=true righe GPS=12 scartate=0
       via diretto: stato 200, 159604 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1765
-    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1765 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1765
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo pdf, 314980 byte, righe lette=0
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1766
-    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1766 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1766
-  nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-5
+    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo csv, 3298 byte, righe lette=10
+  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-09-25
+    fasce GPS: F1=3 F2=5
+    classi GPS (classe:fascia=righe): A020:F1=1 AAAA:F1=1 AM30:F2=1 AS2B:F2=1 B015:F2=1 B016:F2=2 EEEE:F1=1
+    ok [turno]: calibrato=true righe GPS=8 scartate=0
       via diretto: stato 200, 159607 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1770
     collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo xlsx, 19556 byte, righe lette=60
@@ -10006,41 +10157,31 @@ Warning: TT: undefined function: 21
   nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-6-
       via diretto: stato 200, 159579 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1777
-    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1777 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1777
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo pdf, 314865 byte, righe lette=0
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1776
     documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1776 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1776
-  nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-8--
-      via diretto: errore HTTP 509 su https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-9
+  documento di tipo decreto, non è un bollettino: ignoro zionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1777
+      via diretto: stato 200, 159597 caratteri -> OK
+  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1781
+    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1781 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1781
+  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1780
+    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1780 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1780
+  nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-9
+      via diretto: stato 200, 159575 caratteri -> OK
+  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1789
+    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1789 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1789
+  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1788
+    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1788 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1788
+  nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-9-1
+      via diretto: errore HTTP 509 su https://www.istruzionesavona.gov.it/pagine/nomine-da-gps----turno-11
         diagnosi blocco: stato 509, server "nginx/1.30.7", 0 caratteri
         browser: titolo pagina ""
       via browser: stato 200, 39 caratteri -> non valida
-      via r.jina.ai: stato 200, 149916 caratteri -> OK
-  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1781
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo pdf, 297449 byte, righe lette=0
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1780
-    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo csv, 2107 byte, righe lette=5
-  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-10-13
-    fasce GPS: F1=0 F2=1
-    classi GPS (classe:fascia=righe): B016:F2=1
-    ok [turno]: calibrato=true righe GPS=1 scartate=0
-      via diretto: stato 200, 159575 caratteri -> OK
-  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1789
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo pdf, 319993 byte, righe lette=0
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1788
-    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo xlsx, 11683 byte, righe lette=4
-  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-10-20
-    fasce GPS: F1=1 F2=2
-    classi GPS (classe:fascia=righe): AAAA:F1=1 B006:F2=1 B016:F2=1
-    ok [turno]: calibrato=true righe GPS=3 scartate=0
-      via diretto: stato 200, 159615 caratteri -> OK
+      via r.jina.ai: stato 200, 149934 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1806
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -10048,8 +10189,11 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1805
-    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1805 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1805
-  documento di tipo decreto, non è un bollettino: ignoro zionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1806
+    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo csv, 989 byte, righe lette=2
+  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-10-26
+    fasce GPS: F1=1 F2=1
+    classi GPS (classe:fascia=righe): AAAA:F1=1 B016:F2=1
+    ok [turno]: calibrato=true righe GPS=2 scartate=0
       via diretto: stato 200, 159646 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1810
     collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo xlsx, 11168 byte, righe lette=1
@@ -10059,18 +10203,19 @@ Warning: TT: undefined function: 21
     ok [turno]: calibrato=true righe GPS=1 scartate=0
       via diretto: stato 200, 159596 caratteri -> OK
   scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1824
-    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1824 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1824
-  scarico https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1823
-    documento non leggibile: https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1823 HTTP 509 su https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1823
-  nessun PDF utilizzabile in https://www.istruzionesavona.gov.it/pagine/nomine-da-gps----turno-12-
-  TURNO MANCANTE: 11
+    collegamento di condivisione (www.istruzionesavona.gov.it/pvw2/app/default/tools.php): tipo xlsx, 14330 byte, righe lette=22
+  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-11-25
+    fasce GPS: F1=0 F2=1
+    classi GPS (classe:fascia=righe): AS12:F2=1
+    ok [turno]: calibrato=true righe GPS=1 scartate=0
+  TURNO MANCANTE: 8
   non leggibili che pesano sulle strisce (6):
      · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-1-2
-     · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-5
+     · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-2-
      · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-6-
-     · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-8--
-     · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps----turno-12-
-     · 2026-10-27  turno mancante 11 (prima del 12)
+     · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-9
+     · 2026-11-29  https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-9-1
+     · 9999  turno mancante 8 (prima del 9)
   turni letti=7 non letti=6 -> da verificare
   tengo i dati precedenti: turni letti ora=7, prima=13, pagine=15
 -- AQ L'Aquila --
@@ -10471,7 +10616,7 @@ Warning: TT: undefined function: 21
   scarico https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2023/09/viciniorita-piccoli-zonali.pdf
     OCR: nessuna pagina scansionata nel documento
   scarico https://usrveneto.sharepoint.com/
-    collegamento di condivisione (usrveneto.sharepoint.com/): tipo sconosciuto, 59510 byte, righe lette=0
+    collegamento di condivisione (usrveneto.sharepoint.com/): tipo sconosciuto, 59547 byte, righe lette=0
   scarico https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOOUSPBL.REGISTRO-UFFICIALEU.0005922.12-11-2026.pdf
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -10605,13 +10750,13 @@ Warning: getHexString - ignoring invalid character: 104
 Warning: Indexing all PDF objects
     documento non leggibile: https://venezia.istruzioneveneto.gov.it/wp-content/uploads/AllegatiAttiAlboPretorio/2026/11/Bollettino-XII-Turno-di-nomine.pdf Invalid PDF structure.
   scarico https://usrveneto.sharepoint.com/monitoraggi/
-    collegamento di condivisione (usrveneto.sharepoint.com/monitoraggi/): tipo sconosciuto, 59413 byte, righe lette=0
+    collegamento di condivisione (usrveneto.sharepoint.com/monitoraggi/): tipo sconosciuto, 59417 byte, righe lette=0
   scarico https://usrveneto.sharepoint.com/monitoraggi/venezia/
-    collegamento di condivisione (usrveneto.sharepoint.com/monitoraggi/venezia/): tipo sconosciuto, 59749 byte, righe lette=0
+    collegamento di condivisione (usrveneto.sharepoint.com/monitoraggi/venezia/): tipo sconosciuto, 59576 byte, righe lette=0
   scarico https://usrveneto.sharepoint.com/ds/
-    collegamento di condivisione (usrveneto.sharepoint.com/ds/): tipo sconosciuto, 59312 byte, righe lette=0
+    collegamento di condivisione (usrveneto.sharepoint.com/ds/): tipo sconosciuto, 59405 byte, righe lette=0
   scarico https://usrveneto.sharepoint.com/personale/
-    collegamento di condivisione (usrveneto.sharepoint.com/personale/): tipo sconosciuto, 59482 byte, righe lette=0
+    collegamento di condivisione (usrveneto.sharepoint.com/personale/): tipo sconosciuto, 59526 byte, righe lette=0
     fasce GPS: F1=0 F2=0
     ok [turno]: calibrato=false righe GPS=0 scartate=0
   scartati 1 decreti (non sono bollettini)
@@ -11036,8 +11181,7 @@ Warning: TT: undefined function: 21
   turni letti=8 non letti=0 -> provincia completa
 -- KR Crotone --
 link da Orizzonte Scuola: 10
-ricerca automatica file su https://www.istruzione.calabria.it/crotone -> 10 file
-totale pagine da controllare: 20
+totale pagine da controllare: 10
   scarico https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/08/BOLLETTINO-N.-1.pdf
   data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-08-31
     fasce GPS: F1=452 F2=38
@@ -11084,42 +11228,11 @@ totale pagine da controllare: 20
     fasce GPS: F1=2 F2=0
     classi GPS (classe:fascia=righe): ADSS:F1=1 AM30:F1=1
     ok [turno]: calibrato=true righe GPS=2 scartate=0
-  scarico https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/11/bollettino-n.-7-per-il-sito.zip
-      zip: 3 file (pdf/xlsx/csv), righe lette=4
-  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-11-18
-    fasce GPS: F1=2 F2=0
-    classi GPS (classe:fascia=righe): AM30:F1=1 EEEE:F1=1
-    ok [turno]: calibrato=true righe GPS=2 scartate=0
-  stesso documento già trovato in questo giro, salto: https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/11/bollettino-n.-6-nomine-a-tempo-determinato-personale-docente.pdf
-  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: 26/11/bollettino-n.-6-nomine-a-tempo-determinato-personale-docente.pdf
-  scarico https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/11/bollettino-n.-5-nomine-a-tempo-determinato-personale-docente.pdf
-  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-11-05
-    fasce GPS: F1=9 F2=0
-    classi GPS (classe:fascia=righe): A028:F1=1 ADSS:F1=4 AL56:F1=1 AM30:F1=1 AM56:F1=1 B017:F1=1
-    ok [turno]: calibrato=true righe GPS=9 scartate=0
-  stesso documento già trovato in questo giro, salto: https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-bollettino-n.4.pdf
-  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: .it/crotone/wp-content/uploads/2026/10/integrazione-bollettino-n.4.pdf
-  stesso documento già trovato in questo giro, salto: https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/bollettino-n.-4-nomine-a-tempo-determinato.pdf
-  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: content/uploads/2026/10/bollettino-n.-4-nomine-a-tempo-determinato.pdf
-  stesso documento già trovato in questo giro, salto: https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/III-bollettino-nomine-a-t.d.-2026-2027.pdf
-  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: /wp-content/uploads/2026/10/III-bollettino-nomine-a-t.d.-2026-2027.pdf
-  stesso documento già trovato in questo giro, salto: https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/09/bollettino-n.-2-nomine-a-tempo-determinato-personale-docente.pdf
-  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: 26/09/bollettino-n.-2-nomine-a-tempo-determinato-personale-docente.pdf
-  stesso documento già trovato in questo giro, salto: https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/08/BOLLETTINO-N.-1.pdf
-  tutti i documenti di questa pagina sono già stati letti in questo giro: non la conto tra i non leggibili: one.calabria.it/crotone/wp-content/uploads/2026/08/BOLLETTINO-N.-1.pdf
-  scarico https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf
-    OCR: nessuna pagina scansionata nel documento
-  documento di tipo decreto, non è un bollettino: ignoro o-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf
-  scarico https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/08/KR-Risultato-AssegnazioneSede-TURNO4-20260820-125652.pdf
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-    OCR: nessuna pagina scansionata nel documento
-Warning: TT: undefined function: 21
-  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-08-20
-    fasce GPS: F1=0 F2=0
-    ok [turno]: calibrato=false righe GPS=0 scartate=0
-  ignorati 1 documenti non leggibili precedenti al primo bollettino letto (2026-08-31)
-  turni letti=8 non letti=0 -> provincia completa
+  TURNO MANCANTE: 5
+  non leggibili che pesano sulle strisce (1):
+     · 2026-11-11  turno mancante 5 (prima del 6)
+  turni letti=6 non letti=1 -> da verificare
+  tengo i dati precedenti: turni letti ora=6, prima=8, pagine=10
 -- RC Reggio Calabria --
 link da Orizzonte Scuola: 15
 totale pagine da controllare: 15
@@ -11289,6 +11402,7 @@ totale pagine da controllare: 5
 link da Orizzonte Scuola: 11
 totale pagine da controllare: 11
   scarico https://usrfvg.gov.it/export/sites/default/it/home/menu/uffici/ufficio-territoriale-di-pordenone/allegati/260828-allegato2_nomine.pdf
+  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-08-28
     fasce GPS: F1=346 F2=152
     classi GPS (classe:fascia=righe): A007:F1=1 A008:F2=1 A010:F2=2 A011:F1=4 A011:F2=1 A013:F1=1 A014:F1=1 A016:F2=2 A018:F1=1 A018:F2=1 A019:F1=3 A020:F2=4 A021:F1=1 A021:F2=1 A023:F1=1 A023:F2=3 A026:F1=11 A026:F2=7 A027:F1=3 A027:F2=2 A028:F1=8 A028:F2=5 A034:F1=2 A037:F1=2 A037:F2=3 A040:F2=3 A041:F1=3 A041:F2=6 A042:F1=3 A042:F2=3 A044:F1=1 A045:F1=2 A045:F2=1 A046:F1=10 A047:F1=2 A050:F1=6 A050:F2=1 A051:F2=2 A054:F1=4 A060:F1=3 A060:F2=1 A065:F2=1 AAAA:F1=3 ADAA:F1=3 ADEE:F1=1 ADEE:F2=11 ADMM:F1=34 ADMM:F2=12 ADSS:F1=76 AG56:F1=1 AI56:F2=1 AL56:F1=1 AM01:F1=3 AM01:F2=2 AM12:F1=25 AM12:F2=2 AM2A:F1=2 AM2B:F1=6 AM2B:F2=1 AM2C:F1=2 AM2C:F2=1 AM2D:F2=1 AM30:F1=5 AM30:F2=3 AM48:F1=4 AM48:F2=2 AM56:F1=1 AN56:F1=2 AS01:F1=3 AS01:F2=1 AS12:F1=10 AS23:F2=1 AS2A:F2=2 AS2B:F1=9 AS2C:F1=1 AS2C:F2=1 AS2D:F1=2 AS2D:F2=1 AS2I:F1=1 AS48:F1=3 B003:F2=3 B006:F1=1 B006:F2=1 B007:F2=3 B012:F1=1 B014:F1=3 B014:F2=1 B015:F1=4 B015:F2=5 B016:F1=3 B016:F2=3 B017:F1=2 B017:F2=11 B020:F1=1 B023:F1=1 B026:F2=1 BB02:F1=1 BC02:F1=1 BC02:F2=1 EEEE:F1=55 EEEE:F2=10 EEEM:F2=21 EEHN:F1=2
     ok [turno]: calibrato=true righe GPS=498 scartate=0
@@ -11364,6 +11478,7 @@ link da Orizzonte Scuola: 10
 totale pagine da controllare: 10
   scartati 1 decreti (non sono bollettini)
   scarico https://usrfvg.gov.it/export/sites/default/it/home/menu/uffici/Direzione/Ufficio3/allegati-ufficio-3/2026/I-bollettino-supplenze.pdf
+  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-08-31
     fasce GPS: F1=174 F2=65
     classi GPS (classe:fascia=righe): A008:F1=1 A009:F2=1 A010:F2=2 A011:F1=5 A011:F2=2 A013:F1=1 A014:F2=1 A015:F1=1 A016:F2=1 A018:F1=2 A019:F1=2 A020:F2=2 A021:F2=1 A026:F1=4 A027:F1=2 A027:F2=1 A028:F1=6 A033:F2=1 A034:F2=1 A037:F1=2 A037:F2=2 A039:F2=1 A040:F1=1 A040:F2=2 A041:F2=3 A042:F2=1 A045:F1=3 A046:F1=4 A047:F2=1 A053:F1=1 A054:F1=1 A060:F1=2 A061:F2=1 A063:F2=1 A065:F2=1 A066:F2=1 AAAA:F1=1 AB56:F2=1 ADAA:F1=1 ADAA:F2=1 ADEE:F2=6 ADMM:F1=22 ADMM:F2=2 ADSS:F1=39 AI56:F2=1 AL55:F2=1 AM01:F1=2 AM12:F1=11 AM2B:F1=4 AM2C:F1=1 AM30:F1=4 AM48:F1=2 AS01:F1=1 AS12:F1=5 AS2A:F1=1 AS2B:F1=6 AS2I:F2=1 AS48:F1=4 B003:F2=1 B006:F2=1 B009:F2=1 B012:F1=1 B012:F2=3 B014:F1=1 B014:F2=1 B015:F1=1 B015:F2=1 B016:F1=1 B016:F2=2 B017:F1=3 B017:F2=2 B022:F1=1 BA02:F1=1 BC02:F2=1 EEEE:F1=21 EEEE:F2=2 EEEM:F2=10 EEIL:F1=2
     ok [turno]: calibrato=true righe GPS=239 scartate=0
@@ -11965,7 +12080,9 @@ Warning: TT: undefined function: 32
     OCR: nessuna pagina scansionata nel documento
   scarico https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/VII%20TURNO/Bollettino_TotaleNomine_VII_TURNO.xlsx
   scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1650
-    documento non leggibile: https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1650 HTTP 509 su https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1650
+Warning: TT: undefined function: 32
+    collegamento di condivisione (www.istruzionegenova.gov.it/pvw2/app/default/tools.php): tipo pdf, 256825 byte, righe lette=0
+Warning: TT: undefined function: 32
   scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1649
     documento non leggibile: https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1649 HTTP 509 su https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1649
   scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1648
@@ -12037,31 +12154,31 @@ Warning: TT: undefined function: 32
   nessun PDF utilizzabile in https://www.istruzionegenova.gov.it/pagine/xv-turno-gps---as-2026-2027
   scartati 1 decreti (non sono bollettini)
   scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1676
-    documento non leggibile: https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1676 HTTP 509 su https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1676
-  nessun PDF utilizzabile in https://www.istruzionegenova.gov.it/pagine/xvi-turno-gps---as-2026-2027
-  errore su https://www.istruzionegenova.gov.it/pagine/xvii-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xvii-turno-gps---as-2026-2027
-  errore su https://www.istruzionegenova.gov.it/pagine/xviii-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xviii-turno-gps---as-2026-2027
+Warning: TT: undefined function: 32
+    collegamento di condivisione (www.istruzionegenova.gov.it/pvw2/app/default/tools.php): tipo pdf, 217009 byte, righe lette=0
+Warning: TT: undefined function: 32
+  documento di tipo decreto, non è un bollettino: ignoro zionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1676
+  scartati 1 decreti (non sono bollettini)
+  scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1677
+    documento non leggibile: https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1677 HTTP 509 su https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1677
+  nessun PDF utilizzabile in https://www.istruzionegenova.gov.it/pagine/xvii-turno-gps---as-2026-2027
+  scartati 1 decreti (non sono bollettini)
+  scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1679
+    documento non leggibile: https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1679 HTTP 509 su https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1679
+  nessun PDF utilizzabile in https://www.istruzionegenova.gov.it/pagine/xviii-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xix-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xix-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xx-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xx-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xxi-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xxi-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xxii-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xxii-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xxiii-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xxiii-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xxv-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xxv-turno-gps---as-2026-2027
-  scartati 1 decreti (non sono bollettini)
-  scarico https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/XXVII%20TURNO/Bollettino_XXVII_TURNO_GPS_Genova.pdf
-    OCR: nessuna pagina scansionata nel documento
-  scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1691
-    collegamento di condivisione (www.istruzionegenova.gov.it/pvw2/app/default/tools.php): tipo pdf, 231498 byte, righe lette=0
-  scarico https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1690
-    documento non leggibile: https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1690 HTTP 509 su https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1690
-  data ricavata dall'intestazione Last-Modified del server (meno sicura): 2026-11-24
-    fasce GPS: F1=0 F2=0
-    ok [turno]: calibrato=false righe GPS=0 scartate=0
+  errore su https://www.istruzionegenova.gov.it/pagine/xxvii-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xxvii-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xxviii-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xxviii-turno-gps---as-2026-2027
   errore su https://www.istruzionegenova.gov.it/pagine/xxix-turno-gps---as-2026-2027 -> HTTP 509 su https://www.istruzionegenova.gov.it/pagine/xxix-turno-gps---as-2026-2027
   TURNO MANCANTE: 6
   TURNO MANCANTE: 11
   TURNO MANCANTE: 13
+  TURNO MANCANTE: 16
   non leggibili che pesano sulle strisce (29):
      · 2026-08-31  e.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/I%20TURNO_GPS_GENOVA.pdf?_t=1788190575
      · 2026-09-04  https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/ppp.pdf?_t=1788533921
@@ -12074,7 +12191,7 @@ Warning: TT: undefined function: 32
      · 2026-10-21  ri.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/IX%20turno/Bollettino_TotaleNomine_IX_TURNO.pdf
      · 2026-10-23  iari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/X%20Turno/Bollettino_TotaleNomine_X_TURNO.pdf
      · 2026-10-26  ri.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/XI%20TURNO/Bollettino_TotaleNomine_XI_TURNO.pdf
-     · 9999  https://www.istruzionegenova.gov.it/pagine/xvii-turno-gps---as-2026-2027 (errore)
+     · 2026-11-29  https://www.istruzionegenova.gov.it/pagine/xviii-turno-gps---as-2026-2027
   turni letti=0 non letti=29 -> da verificare
 -- AP Ascoli Piceno --
 link da Orizzonte Scuola: 19
@@ -13028,7 +13145,7 @@ Call log:
      link a possibili pagine dei turni: 0
      link ad atti/albo/scarica: 0
      blocco anti-robot nel testo: false
-     testo: anzia, Primaria, Secondaria di primo e secondo grado Nomine Bollettino Fase 6.zip New Hot File Size: 240.04 kB Date: 14 Ottobre 2026 Downloads: 6398 
+     testo: anzia, Primaria, Secondaria di primo e secondo grado Nomine Bollettino Fase 6.zip New Hot File Size: 240.04 kB Date: 14 Ottobre 2026 Downloads: 6410 
      testo: carichi a tempo determinato da GAE e GPS –Chiarimenti sugli esiti della Fase 1 delle supplenze e modalità di gestione delle segnalazioni. m_pi.AO
      testo: carichi a tempo determinato da GAE e GPS –Chiarimenti sugli esiti della Fase 1 delle supplenze e modalità di gestione delle segnalazioni. Prot. n
      testo: NFERME DEI DOCENTI A TEMPO DETERMINATO SU POSTO DI SOSTEGNO ESITO fase 0 incarichi t.d. personale docente confermato sostegno a.s. 2026-2027.AOO
@@ -13487,10 +13604,16 @@ Warning: TT: undefined function: 21
     ok [turno]: calibrato=true righe GPS=18 scartate=0
   nessun PDF o foglio trovato in https://ag.usr.sicilia.it/decreto-revoca-nomina-a-t-d-su-cdc-a060-conferita-con-provvedimento-terzo-turno-di-nomine-gps/
   scarico https://ag.usr.sicilia.it/download/2294/21040/21043/bollettino-totale-nomine-iv-turno.pdf
-  data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-10-01
-    fasce GPS: F1=11 F2=1
-    classi GPS (classe:fascia=righe): A019:F1=1 A027:F1=1 A047:F2=1 AB56:F1=1 ADMM:F1=2 AG56:F1=1 AM01:F1=1 AM2A:F1=1 AS2A:F1=1 AS2B:F1=1 B016:F1=1
-    ok [turno]: calibrato=true righe GPS=12 scartate=0
+    documento non leggibile: https://ag.usr.sicilia.it/download/2294/21040/21043/bollettino-totale-nomine-iv-turno.pdf The operation was aborted due to timeout
+  scarico https://ag.usr.sicilia.it/download/2294/21040/21042/m_pi-aoouspag-registro-ufficialeu-0018705-01-10-2026.pdf
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+    OCR: nessuna pagina scansionata nel documento
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+  documento di tipo decreto, non è un bollettino: ignoro 4/21040/21042/m_pi-aoouspag-registro-ufficialeu-0018705-01-10-2026.pdf
   nessun PDF o foglio trovato in https://ag.usr.sicilia.it/decreto-revoca-nomina-a-t-d-per-la-cdc-admm-conferita-con-provvedimento-quarto-turno-di-nomine-gps/
   scarico https://ag.usr.sicilia.it/download/2364/21508/21511/esiti-bollettino-quinto-turno-di-nomina-gps-a_s_-2026_2027.pdf
   data ricavata dai metadati del PDF, data di creazione (meno sicura): 2026-10-23
@@ -13517,7 +13640,11 @@ Warning: TT: undefined function: 21
     fasce GPS: F1=5 F2=0
     classi GPS (classe:fascia=righe): ADAA:F1=3 ADEE:F1=1 ADSS:F1=1
     ok [turno]: calibrato=true righe GPS=5 scartate=0
-  turni letti=9 non letti=0 -> provincia completa
+  TURNO MANCANTE: 4
+  non leggibili che pesano sulle strisce (1):
+     · 2026-10-23  turno mancante 4 (prima del 5)
+  turni letti=8 non letti=1 -> da verificare
+  tengo i dati precedenti: turni letti ora=8, prima=9, pagine=15
 -- CT Catania --
 link da Orizzonte Scuola: 10
 totale pagine da controllare: 10
@@ -14470,7 +14597,7 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
     ok [rett]: calibrato=false righe GPS=0 scartate=0
   scarico https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-I-turno-supplenze-del-01-09-2026.pdf
-    righe scartate (testo oscurato): xxxxx xxxxxxxxxxxx xxxxxxxxxxxx 137.39999775:GPS xxxxxxxxxxxx 181.68000375:83 210.599991:34 x xxxxxxx xxxxxx 242.04000075000002 // xxxxxx xxxxxxxx xxxxxxx GPS F1 82 36 ADMM - SOSTEGNO SCUOLA xxxxxxxxxx I GRAD // xxxxxx xxxxxxxx xxxxxxxxx GPS F1 84 28 x xxxxxxx xxxxxx ADMM - SOSTEGNO xxxxx | xxxxx xxxxxxxxxxxx xxxxxxxxxxxx 137.39999775:GPS xxxxxxxxxxxx 181.68000375:84 210.599991:28 x xxxxxxx xxxxxx 242.04000075000 // xxxxxx xxxxxx xxxxxxxx GPS F1 83 34 x xxxxxxx xxxxxx ADMM - SOSTEGNO SCUOLA S // xxxxxx xxxxx xxxxx GPS F2 1 233 ADMM - SOSTEGNO SCUOLA xxxxxxxxxx I xxxxx xxx | xxxxx xxxxxxxxxxxx xxxxxxxxxxxx 137.39999775:GPS xxxxxxxxxxxx 180.24000525:111 210.599991:62 x - Inclusione con riserva xxx xxxxxx // xxxxxx xxxxxx xxxxx GPS F1 110 66 ADSS - SOSTEGNO SCUOLA xxxxxxxxxx II xxxxx  // xxxxxx xxxxxxxxxx xxxxx GPS F1 113 59 x - Inclusione con riserva xxx xxxxxxxx | xxxxx xxxxxxxxxxxx xxxxxxxxxxxx 137.39999775:GPS xxxxxxxxxxxx 180.24000525:113 210.599991:59 x - Inclusione con riserva xxx xx // xxxxxx xxxxxx xxxxx GPS F1 111 62 x - Inclusione con riserva xxx xxxxxxxxxxxx // xxxxxx DI xxxxxx xxxxxxx GPS F1 115 55 ADSS - SOSTEGNO SCUOLA xxxxxxxxxx II x
+    righe scartate (testo oscurato): xxxxxx@52 xxxxxxxx@96 GPS@137 F1@161 83@182 34 x xxxxxxx xxxxxx@211 ADMM - SOSTEGNO SCUOLA xxxxxxxxxx I xxxxx@242 ROMM80002L@380 xxxxxx - xxxxxxxxxxx@418 posto intero xx 30/6@528 INTERNA@654 SOSTEGNO@748 | xxxxxxxx@52 xxxxxxxxx@96 GPS@137 F1@161 84@182 28 x xxxxxxx xxxxxx@211 ADMM - SOSTEGNO SCUOLA xxxxxxxxxx I xxxxx@242 ROMM80002L@380 xxxxxx - xxxxxxxxxxx@418 posto intero xx 30/6@528 INTERNA@654 SOSTEGNO@748 | xxxxxx@52 xxxxx@96 GPS@137 F1@161 111@180 62 x - Inclusione con riserva xxx xxxxxxxxxxxx del xxxxxx xxxxxx@211 ADSS - SOSTEGNO SCUOLA xxxxxxxxxx II xxxxx@242 ROIS00700D@380 xxxxxx "PRIMO xxxxx xxxxx xxxxxxxx@418 posto intero xx 30/6@528 INTERNA@654 SOSTEGNO@750 | xxxxxxxxxx@52 xxxxx@96 GPS@137 F1@161 113@180 59 x - Inclusione con riserva xxx xxxxxxxxxxxx del xxxxxx xxxxxx@211 ADSS - SOSTEGNO SCUOLA xxxxxxxxxx II xxxxx@242 ROIS00100E@380 xxxxxx xxxxxx xxxxxxxxxxxx xxxxx@418 posto intero xx 30/6@528 INTERNA@654 SOSTEGNO@750
     fasce GPS: F1=263 F2=121
     classi GPS (classe:fascia=righe): A005:F2=1 A009:F1=1 A011:F1=2 A014:F1=1 A016:F2=1 A018:F1=2 A019:F1=1 A020:F1=1 A020:F2=2 A021:F1=2 A023:F2=3 A026:F1=4 A026:F2=4 A027:F1=1 A028:F1=3 A031:F2=1 A034:F2=1 A041:F2=5 A042:F2=1 A045:F1=3 A045:F2=3 A046:F1=4 A047:F1=2 A050:F1=5 A050:F2=2 A051:F1=1 A051:F2=1 A052:F2=1 A054:F1=1 A060:F1=3 A060:F2=2 AAAA:F1=6 AB56:F1=1 ADAA:F1=6 ADAA:F2=6 ADEE:F1=6 ADEE:F2=26 ADMM:F1=34 ADMM:F2=7 ADSS:F1=78 ADSS:F2=10 AG56:F1=1 AG56:F2=1 AJ56:F1=2 AM01:F1=1 AM01:F2=1 AM12:F1=12 AM2A:F1=3 AM2A:F2=2 AM2B:F1=7 AM2C:F1=1 AM2D:F2=1 AM30:F1=1 AM48:F1=3 AS01:F1=1 AS01:F2=1 AS12:F1=4 AS2A:F1=3 AS2B:F1=6 AS2B:F2=4 AS2C:F1=5 AS2D:F2=1 AS48:F1=4 B003:F2=2 B006:F2=1 B011:F2=1 B012:F2=2 B014:F2=2 B015:F1=2 B015:F2=2 B016:F1=1 B016:F2=1 B017:F2=2 B019:F1=1 B020:F1=1 B020:F2=1 B021:F2=2 B022:F1=1 BA02:F2=1 BB02:F2=1 EEEE:F1=35 EEEM:F2=14 PPPP:F2=1
     ok [turno]: calibrato=true righe GPS=384 scartate=5
@@ -14720,5 +14847,5 @@ totale pagine da controllare: 12
     classi GPS (classe:fascia=righe): A028:F2=1 AAAA:F1=1
     ok [turno]: calibrato=true righe GPS=2 scartate=0
   turni letti=12 non letti=0 -> provincia completa
-RIEPILOGO DA VERIFICARE: letti con OCR=0 | zero righe=0 | non letti=94 | turni mancanti=15
+RIEPILOGO DA VERIFICARE: letti con OCR=0 | zero righe=0 | non letti=95 | turni mancanti=17
 Scritto /home/runner/work/atrium/atrium/data/bollettini.json
