@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T14:17:16.300Z",
+ "aggiornato": "2026-11-30T18:15:20.970Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -64,6 +64,13 @@
    "turno": null,
    "data": "2026-11-23",
    "url": "https://www.mim.gov.it/documents/9081736/10325736/m_pi.AOOUSPMB.REGISTRO+UFFICIALE%28U%29.0021578.23-11-2026.pdf/7e23fa50-1f07-6b80-4d78-623aa9083927?version=1.0&t=1795430533889",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "MB",
+   "turno": null,
+   "data": "2026-11-30",
+   "url": "https://www.mim.gov.it/documents/9081736/10325736/m_pi.AOOUSPMB.REGISTRO+UFFICIALE%28U%29.0022166.30-11-2026.pdf/221537c9-3e21-ea59-e357-ccc20954ae87?version=1.0&t=1796048993439",
    "nota": "formato non riconosciuto"
   },
   {
@@ -497,11 +504,6 @@
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
   {
-   "provincia": "AT",
-   "turno": 16,
-   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
    "provincia": "IM",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
@@ -527,34 +529,19 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
+   "provincia": "KR",
+   "turno": 5,
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
+  },
+  {
    "provincia": "GE",
    "turno": 6,
    "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
   },
   {
-   "provincia": "AP",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
    "provincia": "ME",
    "turno": 4,
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
-  },
-  {
-   "provincia": "PI",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
   },
   {
    "provincia": "RO",
@@ -1093,13 +1080,6 @@
    "turno": null,
    "data": "2026-11-30",
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/09/m_pi.AOOUSPPZ.REGISTRO-UFFICIALEU.0011335.22-09-2026.pdf",
-   "pagine": 3
-  },
-  {
-   "provincia": "KR",
-   "turno": null,
-   "data": "2026-10-26",
-   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
    "pagine": 3
   },
   {
