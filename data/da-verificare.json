@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T05:28:01.102Z",
+ "aggiornato": "2026-11-30T07:32:05.380Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -182,13 +182,6 @@
    "provincia": "BA",
    "turno": null,
    "data": "2026-08-31",
-   "url": "https://www.istruzionebat.it/wp-content/uploads/2026/09/Disponilita-totali-Turno-1-BAT.pdf",
-   "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "BA",
-   "turno": null,
-   "data": "2026-08-31",
    "url": "https://www.istruzionebat.it/wp-content/uploads/2026/08/ALLEGATO-esiti-assegnazione-sede-Turno-5_26-27.pdf",
    "nota": "formato non riconosciuto"
   },
@@ -253,13 +246,6 @@
    "turno": 11,
    "data": "2026-11-17",
    "url": "https://usrveneto.sharepoint.com/monitoraggi/venezia/",
-   "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "TE",
-   "turno": null,
-   "data": "2026-11-13",
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Convocazione-assemblea-ANP-interprovinciale-18-Novembre-2026.pdf.p7m.pdf",
    "nota": "formato non riconosciuto"
   },
   {
@@ -438,13 +424,6 @@
    "nota": "formato non riconosciuto"
   },
   {
-   "provincia": "AP",
-   "turno": null,
-   "data": "2026-08-28",
-   "url": "https://www.uspascolipiceno.it/wordpress/wp-content/uploads/2026/08/SUPPLENZE-personale-ATA_AA_AT-operazioni-nomine-del-28.08.2026_Firmato.pdf",
-   "nota": "formato non riconosciuto"
-  },
-  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -499,20 +478,6 @@
    "data": "2026-11-30",
    "url": "https://rg.usr.sicilia.it/download/1704/11351/11354/documenti.zip",
    "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "PI",
-   "turno": null,
-   "data": "2026-11-20",
-   "url": "https://www.usp-pi.it/wp-content/uploads/2026/11/DISP_DECIMO_TURNO.pdf",
-   "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "PI",
-   "turno": null,
-   "data": "2026-09-08",
-   "url": "https://www.usp-pi.it/wp-content/uploads/2026/09/Nomine-AA-AT.pdf",
-   "nota": "formato non riconosciuto"
   }
  ],
  "turniMancanti": [
@@ -530,16 +495,6 @@
    "provincia": "AL",
    "turno": 16,
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
-   "provincia": "AT",
-   "turno": 16,
-   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
-   "provincia": "EN",
-   "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
   },
   {
    "provincia": "IM",
@@ -565,6 +520,11 @@
    "provincia": "IM",
    "turno": 10,
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
+  },
+  {
+   "provincia": "KR",
+   "turno": 5,
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
   },
   {
    "provincia": "GE",
@@ -645,20 +605,6 @@
    "data": "2026-11-03",
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/11/dotazioni-organiche-sostegno-a.s.-2026_2027-prot.n.-7622.22-10-2026.pdf",
    "pagine": 8
-  },
-  {
-   "provincia": "AV",
-   "turno": null,
-   "data": "2026-11-30",
-   "url": "https://atavellino.it/wp-content/uploads/2026/09/CS-ASSEGNAZIONE-SEDI-TURNO-1-GP24-signed.pdf",
-   "pagine": 2
-  },
-  {
-   "provincia": "AV",
-   "turno": null,
-   "data": "2026-11-30",
-   "url": "https://atavellino.it/wp-content/uploads/2026/08/Diponibilita-primo-turno-di-nomina-supplenze.pdf",
-   "pagine": 13
   },
   {
    "provincia": "SA",
@@ -1039,13 +985,6 @@
    "pagine": 4
   },
   {
-   "provincia": "LU",
-   "turno": null,
-   "data": "2026-09-03",
-   "url": "https://ustlucca.it/wp-content/uploads/2026/09/m_pi.AOOUSPLU.REGISTRO-UFFICIALEU.0002674.03-09-2026-NOMINE-TERZA-FASCIA.pdf",
-   "pagine": 2
-  },
-  {
    "provincia": "AL",
    "turno": 15,
    "data": "2026-11-30",
@@ -1116,6 +1055,13 @@
    "pagine": 3
   },
   {
+   "provincia": "TE",
+   "turno": null,
+   "data": "2026-11-30",
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/B022-IIS-EINSTEIN-DE-LORENZO-POTENZA.pdf",
+   "pagine": 2
+  },
+  {
    "provincia": "PZ",
    "turno": null,
    "data": "2026-11-30",
@@ -1123,17 +1069,10 @@
    "pagine": 3
   },
   {
-   "provincia": "KR",
-   "turno": null,
-   "data": "2026-10-26",
-   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
-   "pagine": 3
-  },
-  {
    "provincia": "GE",
-   "turno": 14,
+   "turno": null,
    "data": "2026-11-30",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1674",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1683",
    "pagine": 6
   },
   {
