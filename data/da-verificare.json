@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T15:14:50.175Z",
+ "aggiornato": "2026-12-03T23:41:12.445Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -291,6 +291,69 @@
    "nota": "formato non riconosciuto"
   },
   {
+   "provincia": "RC",
+   "turno": null,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc16117-20260917/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 3,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc17153-20261006/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 4,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc17798-20261016/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 5,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc18242-20261023/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 6,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc18796-20261030/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 7,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc19102-20261104/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 8,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc19769-20261113/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 9,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc20041-20261118/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "RC",
+   "turno": 10,
+   "data": "2026-12-03",
+   "url": "https://www.istruzioneatprc.it/aoousprc20564-20261125/",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
    "provincia": "GE",
    "turno": 1,
    "data": "2026-08-31",
@@ -368,6 +431,13 @@
    "nota": "formato non riconosciuto"
   },
   {
+   "provincia": "GE",
+   "turno": null,
+   "data": "2026-11-27",
+   "url": "https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/XXIX%20TURNO%20GPS/Bollettino_XXIX_TURNO_GPS_Genova%5B23%5D.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -436,7 +506,27 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
+   "provincia": "VV",
+   "turno": 10,
+   "nota": "bollettino non trovato (si passa dal turno 9 al 11)"
+  },
+  {
+   "provincia": "CZ",
+   "turno": 4,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
+  },
+  {
+   "provincia": "CZ",
+   "turno": 8,
+   "nota": "bollettino non trovato (si passa dal turno 7 al 9)"
+  },
+  {
    "provincia": "AL",
+   "turno": 16,
+   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
+  },
+  {
+   "provincia": "AT",
    "turno": 16,
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
@@ -466,6 +556,26 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
+   "provincia": "AP",
+   "turno": 4,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
+   "turno": 5,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
+   "turno": 6,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "KR",
+   "turno": 5,
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
+  },
+  {
    "provincia": "GE",
    "turno": 6,
    "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
@@ -476,9 +586,24 @@
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
+   "provincia": "PI",
+   "turno": 9,
+   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
+  },
+  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 12,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1093,9 +1218,9 @@
   },
   {
    "provincia": "GE",
-   "turno": 14,
+   "turno": 12,
    "data": "2026-12-03",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1674",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
    "pagine": 6
   },
   {
