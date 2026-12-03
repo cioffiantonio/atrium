@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T12:24:23.114Z",
+ "aggiornato": "2026-12-03T15:14:50.175Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -242,13 +242,6 @@
    "nota": "formato non riconosciuto"
   },
   {
-   "provincia": "AP",
-   "turno": 7,
-   "data": "2026-10-02",
-   "url": "https://www.uspascolipiceno.it/wordpress/wp-content/uploads/2025/02/tabella-viciniorita-AP-e-FM.pdf",
-   "nota": "formato non riconosciuto"
-  },
-  {
    "provincia": "BT",
    "turno": null,
    "data": "2026-11-20",
@@ -285,73 +278,17 @@
   },
   {
    "provincia": "VE",
-   "turno": 12,
-   "data": "2026-11-25",
+   "turno": 13,
+   "data": "2026-12-03",
    "url": "https://usrveneto.sharepoint.com/monitoraggi/",
    "nota": "formato non riconosciuto"
   },
   {
-   "provincia": "RC",
-   "turno": null,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc16117-20260917/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 3,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc17153-20261006/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 4,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc17798-20261016/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 5,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc18242-20261023/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 6,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc18796-20261030/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 7,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc19102-20261104/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 8,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc19769-20261113/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 9,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc20041-20261118/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 10,
-   "data": "2026-12-03",
-   "url": "https://www.istruzioneatprc.it/aoousprc20564-20261125/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
+   "provincia": "VE",
+   "turno": 12,
+   "data": "2026-11-25",
+   "url": "https://usrveneto.sharepoint.com/monitoraggi/venezia/",
+   "nota": "formato non riconosciuto"
   },
   {
    "provincia": "GE",
@@ -499,37 +436,7 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
-   "provincia": "SI",
-   "turno": 2,
-   "nota": "bollettino non trovato (si passa dal turno 1 al 5)"
-  },
-  {
-   "provincia": "SI",
-   "turno": 3,
-   "nota": "bollettino non trovato (si passa dal turno 1 al 5)"
-  },
-  {
-   "provincia": "SI",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 1 al 5)"
-  },
-  {
-   "provincia": "CZ",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
-  },
-  {
-   "provincia": "CZ",
-   "turno": 8,
-   "nota": "bollettino non trovato (si passa dal turno 7 al 9)"
-  },
-  {
    "provincia": "AL",
-   "turno": 16,
-   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
-   "provincia": "AT",
    "turno": 16,
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
@@ -559,26 +466,6 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
-   "provincia": "AP",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 8,
-   "nota": "bollettino non trovato (si passa dal turno 7 al 9)"
-  },
-  {
    "provincia": "GE",
    "turno": 6,
    "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
@@ -589,24 +476,9 @@
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
-   "provincia": "PI",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
-  },
-  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 12,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 13,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -623,6 +495,13 @@
    "data": "2026-10-30",
    "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2026/10/m_pi.AOODRER.REGISTRO-UFFICIALEU.0041761.29-10-2026.pdf",
    "pagine": 6
+  },
+  {
+   "provincia": "FE",
+   "turno": null,
+   "data": "2026-12-03",
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/REGOLAMENTO-CORSA-CAMPESTRE-I-GRADO-2026-27_Firmato.pdf",
+   "pagine": 4
   },
   {
    "provincia": "RE",
@@ -707,6 +586,13 @@
    "data": "2026-12-03",
    "url": "https://www.mim.gov.it/documents/9081911/10331371/m_pi.AOOUSPPV.REGISTRO+UFFICIALE%28U%29.0007101.21-09-2026.pdf/c4cf7484-b984-6630-7ac5-39b028a6e711?version=1.0&t=1789989563571",
    "pagine": 1
+  },
+  {
+   "provincia": "PV",
+   "turno": 14,
+   "data": "2026-12-03",
+   "url": "https://www.mim.gov.it/documents/9081911/10331367/m_pi.AOOUSPPV.REGISTRO+UFFICIALE%28U%29.0009205.03-12-2026.pdf/62929383-c043-83e4-e0bb-e6023ce70091?version=1.0&t=1796290605474",
+   "pagine": 7
   },
   {
    "provincia": "PV",
@@ -1150,13 +1036,6 @@
    "pagine": 6
   },
   {
-   "provincia": "AP",
-   "turno": 8,
-   "data": "2026-10-14",
-   "url": "https://www.uspascolipiceno.it/wordpress/wp-content/uploads/2026/10/m_pi.AOOUSPAP.REGISTRO-UFFICIALEU.0012636.14-10-2026.pdf",
-   "pagine": 5
-  },
-  {
    "provincia": "BT",
    "turno": null,
    "data": "2026-08-31",
@@ -1211,20 +1090,6 @@
    "data": "2026-12-03",
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/09/m_pi.AOOUSPPZ.REGISTRO-UFFICIALEU.0011335.22-09-2026.pdf",
    "pagine": 3
-  },
-  {
-   "provincia": "KR",
-   "turno": null,
-   "data": "2026-10-26",
-   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
-   "pagine": 3
-  },
-  {
-   "provincia": "GE",
-   "turno": 12,
-   "data": "2026-12-03",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
-   "pagine": 6
   },
   {
    "provincia": "GE",
