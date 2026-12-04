@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T11:04:25.708Z",
+ "aggiornato": "2026-12-04T21:18:17.714Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -198,6 +198,13 @@
    "data": "2026-10-16",
    "url": "https://www.istruzione.calabria.it/vibovalentia/wp-content/uploads/2026/10/Disp.-Bollettino-5.pdf",
    "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "CZ",
+   "turno": 12,
+   "data": "2026-12-04",
+   "url": "https://www.istruzione.calabria.it/catanzaro/personale-docente-supplenze-a-s-2026-2027-xii-bollettino-di-nomine/",
+   "nota": "documento non leggibile"
   },
   {
    "provincia": "PD",
@@ -529,41 +536,6 @@
    "nota": "formato non riconosciuto"
   },
   {
-   "provincia": "GE",
-   "turno": 14,
-   "data": "2026-12-04",
-   "url": "https://www.istruzionegenova.gov.it/pagine/xiv-turno-gps---as-2026-2027",
-   "nota": "documento non leggibile"
-  },
-  {
-   "provincia": "GE",
-   "turno": 15,
-   "data": "2026-12-04",
-   "url": "https://www.istruzionegenova.gov.it/pagine/xv-turno-gps---as-2026-2027",
-   "nota": "documento non leggibile"
-  },
-  {
-   "provincia": "GE",
-   "turno": 16,
-   "data": "2026-12-04",
-   "url": "https://www.istruzionegenova.gov.it/pagine/xvi-turno-gps---as-2026-2027",
-   "nota": "documento non leggibile"
-  },
-  {
-   "provincia": "GE",
-   "turno": 17,
-   "data": "2026-12-04",
-   "url": "https://www.istruzionegenova.gov.it/pagine/xvii-turno-gps---as-2026-2027",
-   "nota": "documento non leggibile"
-  },
-  {
-   "provincia": "GE",
-   "turno": 20,
-   "data": "2026-12-04",
-   "url": "https://www.istruzionegenova.gov.it/pagine/xx-turno-gps---as-2026-2027",
-   "nota": "documento non leggibile"
-  },
-  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -632,11 +604,6 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
-   "provincia": "BA",
-   "turno": 14,
-   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
-  },
-  {
    "provincia": "CZ",
    "turno": 4,
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
@@ -647,17 +614,22 @@
    "nota": "bollettino non trovato (si passa dal turno 7 al 9)"
   },
   {
+   "provincia": "CZ",
+   "turno": 10,
+   "nota": "bollettino non trovato (si passa dal turno 9 al 12)"
+  },
+  {
+   "provincia": "CZ",
+   "turno": 11,
+   "nota": "bollettino non trovato (si passa dal turno 9 al 12)"
+  },
+  {
    "provincia": "PO",
    "turno": 13,
    "nota": "bollettino non trovato (si passa dal turno 12 al 14)"
   },
   {
    "provincia": "AL",
-   "turno": 16,
-   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
-   "provincia": "AT",
    "turno": 16,
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
@@ -687,59 +659,9 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
-   "provincia": "SV",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "KR",
-   "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
-  },
-  {
    "provincia": "GE",
    "turno": 6,
    "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
-  },
-  {
-   "provincia": "GE",
-   "turno": 11,
-   "nota": "bollettino non trovato (si passa dal turno 10 al 14)"
-  },
-  {
-   "provincia": "GE",
-   "turno": 12,
-   "nota": "bollettino non trovato (si passa dal turno 10 al 14)"
-  },
-  {
-   "provincia": "GE",
-   "turno": 13,
-   "nota": "bollettino non trovato (si passa dal turno 10 al 14)"
-  },
-  {
-   "provincia": "GE",
-   "turno": 18,
-   "nota": "bollettino non trovato (si passa dal turno 17 al 20)"
-  },
-  {
-   "provincia": "GE",
-   "turno": 19,
-   "nota": "bollettino non trovato (si passa dal turno 17 al 20)"
   },
   {
    "provincia": "ME",
@@ -747,24 +669,9 @@
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
-   "provincia": "PI",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
-  },
-  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 12,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 13,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1238,6 +1145,13 @@
    "pagine": 4
   },
   {
+   "provincia": "BA",
+   "turno": null,
+   "data": "2026-12-04",
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/turno-1_Firmato.pdf",
+   "pagine": 4
+  },
+  {
    "provincia": "PO",
    "turno": 13,
    "data": "2026-12-04",
@@ -1392,17 +1306,17 @@
    "pagine": 3
   },
   {
-   "provincia": "GE",
-   "turno": 12,
-   "data": "2026-12-04",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
-   "pagine": 6
+   "provincia": "KR",
+   "turno": null,
+   "data": "2026-10-26",
+   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
+   "pagine": 3
   },
   {
    "provincia": "GE",
    "turno": null,
    "data": "2026-12-04",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1679",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1684",
    "pagine": 6
   },
   {
