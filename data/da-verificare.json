@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T07:50:41.852Z",
+ "aggiornato": "2026-12-04T11:04:25.708Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -249,6 +249,13 @@
    "nota": "formato non riconosciuto"
   },
   {
+   "provincia": "SV",
+   "turno": 15,
+   "data": "2026-12-04",
+   "url": "https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1837",
+   "nota": "formato non riconosciuto"
+  },
+  {
    "provincia": "BT",
    "turno": null,
    "data": "2026-11-20",
@@ -281,6 +288,90 @@
    "turno": 12,
    "data": "2026-12-04",
    "url": "https://usrveneto.sharepoint.com/",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-12-01",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XIII-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-11-12",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XII-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-11-09",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XI-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-11-04",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-X-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-10-30",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-IX-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-10-28",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-VIII-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-10-22",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-VII-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-10-07",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-VI-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-09-29",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-V-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-09-22",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/09/pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-IV-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-09-14",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/09/pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-III-TURNO_Firmato.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "BL",
+   "turno": null,
+   "data": "2026-09-08",
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/09/pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-II-TURNO_Firmato.pdf",
    "nota": "formato non riconosciuto"
   },
   {
@@ -438,6 +529,41 @@
    "nota": "formato non riconosciuto"
   },
   {
+   "provincia": "GE",
+   "turno": 14,
+   "data": "2026-12-04",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xiv-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 15,
+   "data": "2026-12-04",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xv-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 16,
+   "data": "2026-12-04",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xvi-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 17,
+   "data": "2026-12-04",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xvii-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 20,
+   "data": "2026-12-04",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xx-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -506,9 +632,9 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
-   "provincia": "SI",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
+   "provincia": "BA",
+   "turno": 14,
+   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
   },
   {
    "provincia": "CZ",
@@ -527,6 +653,11 @@
   },
   {
    "provincia": "AL",
+   "turno": 16,
+   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
+  },
+  {
+   "provincia": "AT",
    "turno": 16,
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
@@ -556,9 +687,59 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
+   "provincia": "SV",
+   "turno": 9,
+   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
+  },
+  {
+   "provincia": "AP",
+   "turno": 4,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
+   "turno": 5,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
+   "turno": 6,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "KR",
+   "turno": 5,
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
+  },
+  {
    "provincia": "GE",
    "turno": 6,
    "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
+  },
+  {
+   "provincia": "GE",
+   "turno": 11,
+   "nota": "bollettino non trovato (si passa dal turno 10 al 14)"
+  },
+  {
+   "provincia": "GE",
+   "turno": 12,
+   "nota": "bollettino non trovato (si passa dal turno 10 al 14)"
+  },
+  {
+   "provincia": "GE",
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 10 al 14)"
+  },
+  {
+   "provincia": "GE",
+   "turno": 18,
+   "nota": "bollettino non trovato (si passa dal turno 17 al 20)"
+  },
+  {
+   "provincia": "GE",
+   "turno": 19,
+   "nota": "bollettino non trovato (si passa dal turno 17 al 20)"
   },
   {
    "provincia": "ME",
@@ -566,9 +747,24 @@
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
+   "provincia": "PI",
+   "turno": 9,
+   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
+  },
+  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 12,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1042,13 +1238,6 @@
    "pagine": 4
   },
   {
-   "provincia": "BA",
-   "turno": null,
-   "data": "2026-12-04",
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/turno-1_Firmato.pdf",
-   "pagine": 4
-  },
-  {
    "provincia": "PO",
    "turno": 13,
    "data": "2026-12-04",
@@ -1203,17 +1392,17 @@
    "pagine": 3
   },
   {
-   "provincia": "KR",
-   "turno": null,
-   "data": "2026-10-26",
-   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
-   "pagine": 3
-  },
-  {
    "provincia": "GE",
    "turno": 12,
    "data": "2026-12-04",
    "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
+   "pagine": 6
+  },
+  {
+   "provincia": "GE",
+   "turno": null,
+   "data": "2026-12-04",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1679",
    "pagine": 6
   },
   {
