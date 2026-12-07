@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T18:25:29.021Z",
+ "aggiornato": "2026-12-07T22:22:50.262Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -257,17 +257,73 @@
   },
   {
    "provincia": "IM",
-   "turno": 8,
+   "turno": 9,
    "data": "2026-12-07",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1653",
-   "nota": "righe GPS non leggibili: 4"
+   "url": "https://www.istruzioneimperia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps--as-2026-27--ix-turno",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "IM",
+   "turno": 10,
+   "data": "2026-12-07",
+   "url": "https://www.istruzioneimperia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps-as-2026-27--x-turno",
+   "nota": "documento non leggibile"
   },
   {
    "provincia": "IM",
    "turno": 11,
    "data": "2026-12-07",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1670",
-   "nota": "formato non riconosciuto"
+   "url": "https://www.istruzioneimperia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps-as-2026-27--xi-turno",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "IM",
+   "turno": 12,
+   "data": "2026-12-07",
+   "url": "https://www.istruzioneimperia.gov.it/pagine/pubblicazione-gps-as-2026-27---xii-turno",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "IM",
+   "turno": 14,
+   "data": "2026-12-07",
+   "url": "https://www.istruzioneimperia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps-as-2026-27--xiv-turno",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "IM",
+   "turno": 15,
+   "data": "2026-12-07",
+   "url": "https://www.istruzioneimperia.gov.it/pagine/pubblicazione-xv-turno-gps",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SP",
+   "turno": null,
+   "data": "2026-10-07",
+   "url": "https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---vii-turno-07102026-",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SP",
+   "turno": null,
+   "data": "2026-10-09",
+   "url": "https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---viii-turno-09102026-",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SP",
+   "turno": null,
+   "data": "2026-10-13",
+   "url": "https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---ix-turno-13102026",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SP",
+   "turno": 6,
+   "data": "2026-09-21",
+   "url": "https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---v-turno-21092026---",
+   "nota": "documento non leggibile"
   },
   {
    "provincia": "SV",
@@ -275,6 +331,48 @@
    "data": "2026-12-07",
    "url": "https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1837",
    "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "SV",
+   "turno": 3,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-2-",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SV",
+   "turno": 4,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-4",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SV",
+   "turno": 5,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-5",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SV",
+   "turno": 6,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-5-1",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SV",
+   "turno": 11,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionesavona.gov.it/pagine/nomine-da-gps----turno-11",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "SV",
+   "turno": 13,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionesavona.gov.it/pagine/nomine-da-gps----turno-12-",
+   "nota": "documento non leggibile"
   },
   {
    "provincia": "BT",
@@ -396,6 +494,174 @@
    "nota": "formato non riconosciuto"
   },
   {
+   "provincia": "MC",
+   "turno": 1,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno1.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 2,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno2.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 3,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno3.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 4,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno4.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 5,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno5.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 6,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno6.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 7,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno7.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 8,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno8.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 9,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno9.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 10,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno10.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 11,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno11.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 12,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno12.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 13,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno13.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 14,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno14.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 15,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno15.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 16,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno16.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 17,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno17.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 18,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno18.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 19,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno19.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 20,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno20.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 21,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno21.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 22,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno22.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 23,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno23.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "MC",
+   "turno": 24,
+   "data": "2026-12-07",
+   "url": "https://www.uspmc.sinp.net/wp-content/blogs.dir/84///Bollettino-nomine-TD_Turno24.pdf",
+   "nota": "documento non leggibile"
+  },
+  {
    "provincia": "VE",
    "turno": 13,
    "data": "2026-12-03",
@@ -408,69 +674,6 @@
    "data": "2026-11-25",
    "url": "https://usrveneto.sharepoint.com/monitoraggi/venezia/",
    "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "RC",
-   "turno": null,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc16117-20260917/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 3,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc17153-20261006/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 4,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc17798-20261016/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 5,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc18242-20261023/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 6,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc18796-20261030/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 7,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc19102-20261104/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 8,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc19769-20261113/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 9,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc20041-20261118/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "RC",
-   "turno": 10,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneatprc.it/aoousprc20564-20261125/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
    "provincia": "GE",
@@ -550,6 +753,55 @@
    "nota": "formato non riconosciuto"
   },
   {
+   "provincia": "GE",
+   "turno": null,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xviii-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": null,
+   "data": "2026-12-01",
+   "url": "https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/xxx%20turno/Bollettino_XXX_TURNO_GPS_Genova%5B56%5D.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "GE",
+   "turno": 12,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xii-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 14,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xiv-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 15,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xv-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 16,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xvi-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
+   "provincia": "GE",
+   "turno": 17,
+   "data": "2026-12-07",
+   "url": "https://www.istruzionegenova.gov.it/pagine/xvii-turno-gps---as-2026-2027",
+   "nota": "documento non leggibile"
+  },
+  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -561,7 +813,7 @@
    "turno": null,
    "data": "2026-12-07",
    "url": "https://www.ustlecce.it/index.php/personale-docente?download=3623:avviso-urgente-ai-docenti-aspiranti-a-incarichi-a-tempo-determinato-da-gae-e-gps-chiarimenti-sugli-esiti-della-fase-1-delle-supplenze-e-modalita-di-gestione-delle-segnalazioni",
-   "nota": "nessun PDF o foglio trovato nella pagina"
+   "nota": "documento non leggibile"
   },
   {
    "provincia": "LE",
@@ -618,11 +870,6 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
-   "provincia": "BA",
-   "turno": 14,
-   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
-  },
-  {
    "provincia": "CZ",
    "turno": 4,
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
@@ -653,11 +900,6 @@
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
   {
-   "provincia": "AT",
-   "turno": 16,
-   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
    "provincia": "IM",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
@@ -665,37 +907,37 @@
   {
    "provincia": "IM",
    "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 5 al 8)"
+   "nota": "bollettino non trovato (si passa dal turno 5 al 9)"
   },
   {
    "provincia": "IM",
    "turno": 7,
-   "nota": "bollettino non trovato (si passa dal turno 5 al 8)"
+   "nota": "bollettino non trovato (si passa dal turno 5 al 9)"
   },
   {
    "provincia": "IM",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
+   "turno": 8,
+   "nota": "bollettino non trovato (si passa dal turno 5 al 9)"
   },
   {
    "provincia": "IM",
-   "turno": 10,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 12 al 14)"
   },
   {
-   "provincia": "AP",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
+   "provincia": "SP",
    "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
   },
   {
-   "provincia": "AP",
-   "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+   "provincia": "SV",
+   "turno": 14,
+   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
+  },
+  {
+   "provincia": "KR",
+   "turno": 5,
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
   },
   {
    "provincia": "GE",
@@ -703,29 +945,24 @@
    "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
   },
   {
+   "provincia": "GE",
+   "turno": 11,
+   "nota": "bollettino non trovato (si passa dal turno 10 al 12)"
+  },
+  {
+   "provincia": "GE",
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 12 al 14)"
+  },
+  {
    "provincia": "ME",
    "turno": 4,
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
-   "provincia": "PI",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
-  },
-  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 12,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 13,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1206,6 +1443,13 @@
    "pagine": 4
   },
   {
+   "provincia": "BA",
+   "turno": null,
+   "data": "2026-12-07",
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/turno-1_Firmato.pdf",
+   "pagine": 4
+  },
+  {
    "provincia": "PO",
    "turno": 13,
    "data": "2026-12-07",
@@ -1249,23 +1493,9 @@
   },
   {
    "provincia": "IM",
-   "turno": 9,
+   "turno": 8,
    "data": "2026-12-07",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1656",
-   "pagine": 5
-  },
-  {
-   "provincia": "IM",
-   "turno": 10,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1658",
-   "pagine": 5
-  },
-  {
-   "provincia": "IM",
-   "turno": 12,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1673",
+   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1652",
    "pagine": 5
   },
   {
@@ -1276,18 +1506,25 @@
    "pagine": 5
   },
   {
-   "provincia": "IM",
-   "turno": 14,
+   "provincia": "SP",
+   "turno": 1,
    "data": "2026-12-07",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1678",
-   "pagine": 6
+   "url": "https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1464",
+   "pagine": 4
   },
   {
-   "provincia": "IM",
-   "turno": 15,
-   "data": "2026-12-07",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1680",
-   "pagine": 6
+   "provincia": "SP",
+   "turno": 5,
+   "data": "2026-09-18",
+   "url": "https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1518",
+   "pagine": 4
+  },
+  {
+   "provincia": "SP",
+   "turno": null,
+   "data": "2026-10-02",
+   "url": "https://www.istruzionelaspezia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1530",
+   "pagine": 5
   },
   {
    "provincia": "BT",
@@ -1358,27 +1595,6 @@
    "data": "2026-12-07",
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/09/m_pi.AOOUSPPZ.REGISTRO-UFFICIALEU.0011335.22-09-2026.pdf",
    "pagine": 3
-  },
-  {
-   "provincia": "KR",
-   "turno": null,
-   "data": "2026-10-26",
-   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
-   "pagine": 3
-  },
-  {
-   "provincia": "GE",
-   "turno": 12,
-   "data": "2026-12-07",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
-   "pagine": 6
-  },
-  {
-   "provincia": "GE",
-   "turno": null,
-   "data": "2026-12-07",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1679",
-   "pagine": 6
   },
   {
    "provincia": "CN",
