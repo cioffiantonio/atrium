@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T07:29:29.673Z",
+ "aggiornato": "2026-12-08T11:18:29.049Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -275,13 +275,6 @@
    "data": "2026-12-08",
    "url": "https://www.istruzionesavona.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1837",
    "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "SV",
-   "turno": 2,
-   "data": "2026-12-08",
-   "url": "https://www.istruzionesavona.gov.it/pagine/nomine-da-gps-turno-1-2",
-   "nota": "documento non leggibile"
   },
   {
    "provincia": "BT",
@@ -662,13 +655,6 @@
    "nota": "formato non riconosciuto"
   },
   {
-   "provincia": "GE",
-   "turno": null,
-   "data": "2026-11-26",
-   "url": "https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/XXVIII%20TURNO/Bollettino_XXVIII_TURNO_GPS_Genova.pdf",
-   "nota": "formato non riconosciuto"
-  },
-  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -694,6 +680,13 @@
    "turno": 1,
    "data": "2026-12-08",
    "url": "https://www.ustlecce.it/index.php/personale-docente/file/3620-nomine-a-tempo-determinato-del-personale-docente-per-l-anno-scolastico-2026-27-fase-1-scuola-infanzia-primaria-secondaria-di-primo-e-secondo-grado",
+   "nota": "nessun PDF o foglio trovato nella pagina"
+  },
+  {
+   "provincia": "TA",
+   "turno": null,
+   "data": "2026-10-20",
+   "url": "https://www.usptaranto.it/2026/10/20/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-5/",
    "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
@@ -737,11 +730,6 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
-   "provincia": "BA",
-   "turno": 14,
-   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
-  },
-  {
    "provincia": "CZ",
    "turno": 4,
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
@@ -772,11 +760,6 @@
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
   {
-   "provincia": "AT",
-   "turno": 16,
-   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
    "provincia": "IM",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
@@ -802,24 +785,14 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
-   "provincia": "SV",
-   "turno": 10,
-   "nota": "bollettino non trovato (si passa dal turno 9 al 11)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
+   "provincia": "KR",
    "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
   },
   {
-   "provincia": "AP",
-   "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+   "provincia": "RM",
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 12 al 14)"
   },
   {
    "provincia": "GE",
@@ -832,24 +805,9 @@
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
-   "provincia": "PI",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
-  },
-  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 12,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 13,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1330,6 +1288,13 @@
    "pagine": 4
   },
   {
+   "provincia": "BA",
+   "turno": null,
+   "data": "2026-12-08",
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/turno-1_Firmato.pdf",
+   "pagine": 4
+  },
+  {
    "provincia": "PO",
    "turno": 13,
    "data": "2026-12-08",
@@ -1387,13 +1352,6 @@
   },
   {
    "provincia": "IM",
-   "turno": 12,
-   "data": "2026-12-08",
-   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1673",
-   "pagine": 5
-  },
-  {
-   "provincia": "IM",
    "turno": 13,
    "data": "2026-12-08",
    "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1675",
@@ -1404,6 +1362,13 @@
    "turno": 14,
    "data": "2026-12-08",
    "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1678",
+   "pagine": 6
+  },
+  {
+   "provincia": "IM",
+   "turno": 15,
+   "data": "2026-12-08",
+   "url": "https://www.istruzioneimperia.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1680",
    "pagine": 6
   },
   {
@@ -1477,31 +1442,10 @@
    "pagine": 3
   },
   {
-   "provincia": "KR",
+   "provincia": "GE",
    "turno": null,
-   "data": "2026-10-26",
-   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
-   "pagine": 3
-  },
-  {
-   "provincia": "GE",
-   "turno": 12,
    "data": "2026-12-08",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
-   "pagine": 6
-  },
-  {
-   "provincia": "GE",
-   "turno": 14,
-   "data": "2026-12-08",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1674",
-   "pagine": 6
-  },
-  {
-   "provincia": "GE",
-   "turno": 15,
-   "data": "2026-12-08",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1675",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1685",
    "pagine": 6
   },
   {
