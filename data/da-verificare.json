@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T21:37:50.179Z",
+ "aggiornato": "2026-12-09T00:06:39.419Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -648,6 +648,13 @@
    "nota": "formato non riconosciuto"
   },
   {
+   "provincia": "GE",
+   "turno": null,
+   "data": "2026-12-02",
+   "url": "https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/xxxi%20turno%20gps/Bollettino_XXXI_TURNO_GPS_Genova%5B62%5D.pdf",
+   "nota": "formato non riconosciuto"
+  },
+  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -657,49 +664,42 @@
   {
    "provincia": "LE",
    "turno": null,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://www.ustlecce.it/index.php/personale-docente?download=3623:avviso-urgente-ai-docenti-aspiranti-a-incarichi-a-tempo-determinato-da-gae-e-gps-chiarimenti-sugli-esiti-della-fase-1-delle-supplenze-e-modalita-di-gestione-delle-segnalazioni",
    "nota": "formato non riconosciuto"
   },
   {
    "provincia": "LE",
    "turno": null,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://www.ustlecce.it/index.php/personale-docente?download=3871:nomine-a-tempo-determinato-del-personale-docente-per-l-anno-scolastico-2026-27-fase-7-scuola-dell-infanzia-scuola-primaria-secondaria-di-primo-e-secondo-grado",
    "nota": "formato non riconosciuto"
   },
   {
-   "provincia": "TA",
-   "turno": null,
-   "data": "2026-10-12",
-   "url": "https://www.usptaranto.it/2026/10/12/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-4/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
    "provincia": "PA",
    "turno": 2,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://pa.usr.sicilia.it/supplenze-docenti-da-gae-e-gps-a-s-2026-27-individuazione-e-assegnazione-delle-sedi-ii-turno/",
    "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
    "provincia": "PA",
    "turno": 3,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://pa.usr.sicilia.it/supplenze-docenti-da-gae-e-gps-a-s-2026-27-individuazione-e-assegnazione-delle-sedi-iii-turno/",
    "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
    "provincia": "PA",
    "turno": 4,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://pa.usr.sicilia.it/supplenze-docenti-da-gae-e-gps-a-s-2026-27-individuazione-e-assegnazione-delle-sedi-iv-turno/",
    "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
    "provincia": "RG",
    "turno": null,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://rg.usr.sicilia.it/download/1704/11351/11354/documenti.zip",
    "nota": "formato non riconosciuto"
   }
@@ -714,6 +714,11 @@
    "provincia": "IS",
    "turno": 2,
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
+  },
+  {
+   "provincia": "BA",
+   "turno": 14,
+   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
   },
   {
    "provincia": "CZ",
@@ -746,6 +751,11 @@
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
   {
+   "provincia": "AT",
+   "turno": 16,
+   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
+  },
+  {
    "provincia": "IM",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
@@ -771,9 +781,19 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
-   "provincia": "KR",
+   "provincia": "AP",
+   "turno": 4,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
    "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
+   "turno": 6,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
   },
   {
    "provincia": "RM",
@@ -791,9 +811,24 @@
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
+   "provincia": "PI",
+   "turno": 9,
+   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
+  },
+  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 12,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1274,13 +1309,6 @@
    "pagine": 4
   },
   {
-   "provincia": "BA",
-   "turno": null,
-   "data": "2026-12-08",
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/turno-1_Firmato.pdf",
-   "pagine": 4
-  },
-  {
    "provincia": "PO",
    "turno": 13,
    "data": "2026-12-08",
@@ -1435,23 +1463,30 @@
    "pagine": 3
   },
   {
+   "provincia": "KR",
+   "turno": null,
+   "data": "2026-10-26",
+   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
+   "pagine": 3
+  },
+  {
    "provincia": "GE",
-   "turno": 16,
-   "data": "2026-12-08",
-   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1676",
+   "turno": 12,
+   "data": "2026-12-09",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
    "pagine": 6
   },
   {
    "provincia": "CN",
    "turno": null,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/09/AVVISO-Nomine-GPS-FASE-8.pdf",
    "pagine": 2
   },
   {
    "provincia": "ME",
    "turno": 5,
-   "data": "2026-12-08",
+   "data": "2026-12-09",
    "url": "https://me.usr.sicilia.it/download/2720/28005/28008/aoouspme-registro-ufficiale-2026-0025909.pdf",
    "pagine": 10
   },
