@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T03:14:26.075Z",
+ "aggiornato": "2026-12-10T22:32:33.813Z",
  "ocr": [],
  "zeroRighe": [],
  "nonLetti": [
@@ -169,7 +169,7 @@
    "turno": 12,
    "data": "2026-12-10",
    "url": "https://www.istruzione.calabria.it/catanzaro/personale-docente-supplenze-a-s-2026-2027-xii-bollettino-di-nomine/",
-   "nota": "documento non leggibile"
+   "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
    "provincia": "PD",
@@ -425,16 +425,23 @@
   },
   {
    "provincia": "VE",
+   "turno": 14,
+   "data": "2026-12-10",
+   "url": "https://usrveneto.sharepoint.com/monitoraggi/",
+   "nota": "formato non riconosciuto"
+  },
+  {
+   "provincia": "VE",
    "turno": 13,
    "data": "2026-12-03",
-   "url": "https://usrveneto.sharepoint.com/monitoraggi/",
+   "url": "https://usrveneto.sharepoint.com/monitoraggi/venezia/",
    "nota": "formato non riconosciuto"
   },
   {
    "provincia": "VE",
    "turno": 12,
    "data": "2026-11-25",
-   "url": "https://usrveneto.sharepoint.com/monitoraggi/venezia/",
+   "url": "https://usrveneto.sharepoint.com/ds/",
    "nota": "formato non riconosciuto"
   },
   {
@@ -515,13 +522,6 @@
    "nota": "formato non riconosciuto"
   },
   {
-   "provincia": "GE",
-   "turno": null,
-   "data": "2026-11-27",
-   "url": "https://cspace.spaggiari.eu//pub/GESR0002/GPS%202026-2028/TURNI%20GPS/XXIX%20TURNO%20GPS/Bollettino_XXIX_TURNO_GPS_Genova%5B23%5D.pdf",
-   "nota": "formato non riconosciuto"
-  },
-  {
    "provincia": "BR",
    "turno": 2,
    "data": "2026-09-15",
@@ -583,6 +583,11 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
+   "provincia": "BA",
+   "turno": 14,
+   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
+  },
+  {
    "provincia": "CZ",
    "turno": 4,
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
@@ -613,6 +618,11 @@
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
   {
+   "provincia": "AT",
+   "turno": 16,
+   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
+  },
+  {
    "provincia": "IM",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
@@ -638,9 +648,19 @@
    "nota": "bollettino non trovato (si passa dal turno 8 al 11)"
   },
   {
-   "provincia": "KR",
+   "provincia": "AP",
+   "turno": 4,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
    "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+  },
+  {
+   "provincia": "AP",
+   "turno": 6,
+   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
   },
   {
    "provincia": "GE",
@@ -653,9 +673,24 @@
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
   },
   {
+   "provincia": "PI",
+   "turno": 9,
+   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
+  },
+  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 12,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
+  },
+  {
+   "provincia": "TV",
+   "turno": 13,
+   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1136,13 +1171,6 @@
    "pagine": 4
   },
   {
-   "provincia": "BA",
-   "turno": null,
-   "data": "2026-12-10",
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/turno-1_Firmato.pdf",
-   "pagine": 4
-  },
-  {
    "provincia": "PO",
    "turno": 13,
    "data": "2026-12-10",
@@ -1297,10 +1325,31 @@
    "pagine": 3
   },
   {
+   "provincia": "KR",
+   "turno": null,
+   "data": "2026-10-26",
+   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
+   "pagine": 3
+  },
+  {
    "provincia": "GE",
    "turno": 12,
    "data": "2026-12-10",
    "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1671",
+   "pagine": 6
+  },
+  {
+   "provincia": "GE",
+   "turno": 14,
+   "data": "2026-12-10",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1674",
+   "pagine": 6
+  },
+  {
+   "provincia": "GE",
+   "turno": null,
+   "data": "2026-12-10",
+   "url": "https://www.istruzionegenova.gov.it/pvw2/app/default/tools.php?act=downloadFile&id=1685",
    "pagine": 6
   },
   {
