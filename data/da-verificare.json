@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T13:53:57.062Z",
+ "aggiornato": "2026-12-25T23:50:02.515Z",
  "ocr": [],
  "zeroRighe": [
   {
@@ -52,48 +52,6 @@
    "data": "2026-08-31",
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/tabelle-per-nomine-IRC-26_27_Firmato.pdf",
    "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "AV",
-   "turno": null,
-   "data": "2026-12-25",
-   "url": "https://atavellino.it/graduatorie-provinciali-di-supplenza-terzo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "AV",
-   "turno": null,
-   "data": "2026-12-25",
-   "url": "https://atavellino.it/graduatorie-provinciali-di-supplenza-quarto-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "AV",
-   "turno": null,
-   "data": "2026-12-25",
-   "url": "https://atavellino.it/graduatorie-provinciali-di-supplenza-quinto-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "AV",
-   "turno": null,
-   "data": "2026-12-25",
-   "url": "https://atavellino.it/graduatorie-provinciali-di-supplenza-sesto-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "AV",
-   "turno": 1,
-   "data": "2026-12-25",
-   "url": "https://atavellino.it/graduatorie-provinciali-di-supplenza-primo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "AV",
-   "turno": 2,
-   "data": "2026-12-25",
-   "url": "https://atavellino.it/graduatorie-provinciali-di-supplenza-secondo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
    "provincia": "MB",
@@ -290,41 +248,6 @@
    "data": "2026-09-07",
    "url": "https://www.ufficioscolasticoprovinciale.pistoia.it/wp-content/uploads/2026/09/BOLLETTINO-DI-NOMINA-INCARICHI-A-TEMPO-DETERMINATO-AA-a.s.-2026-27.pdf",
    "nota": "formato non riconosciuto"
-  },
-  {
-   "provincia": "LU",
-   "turno": null,
-   "data": "2026-10-20",
-   "url": "https://ustlucca.it/personale-docente-nomine-gps-a-tempo-determinato-turno-5-a-s-2026-27-del-20-10-2026/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "LU",
-   "turno": null,
-   "data": "2026-10-23",
-   "url": "https://ustlucca.it/personale-docente-nomine-gps-a-tempo-determinato-turno-6-a-s-2026-27-del-23-10-2026/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "LU",
-   "turno": null,
-   "data": "2026-11-09",
-   "url": "https://ustlucca.it/personale-docente-nomine-gps-a-tempo-determinato-turno-7-a-s-2026-27-del-09-11-2026/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "LU",
-   "turno": null,
-   "data": "2026-12-09",
-   "url": "https://ustlucca.it/personale-docente-nomine-gps-a-tempo-determinato-turno-8-a-s-2026-27-del-09-12-2026/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
-  },
-  {
-   "provincia": "LU",
-   "turno": null,
-   "data": "2026-12-18",
-   "url": "https://ustlucca.it/nomine-gps-a-tempo-determinato-turno-9-a-s-2026-27-del-18-12-2026/",
-   "nota": "nessun PDF o foglio trovato nella pagina"
   },
   {
    "provincia": "VV",
@@ -839,11 +762,6 @@
    "nota": "bollettino non trovato (si passa dal turno 1 al 3)"
   },
   {
-   "provincia": "BA",
-   "turno": 14,
-   "nota": "bollettino non trovato (si passa dal turno 13 al 15)"
-  },
-  {
    "provincia": "CZ",
    "turno": 4,
    "nota": "bollettino non trovato (si passa dal turno 3 al 5)"
@@ -870,11 +788,6 @@
   },
   {
    "provincia": "AL",
-   "turno": 16,
-   "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
-  },
-  {
-   "provincia": "AT",
    "turno": 16,
    "nota": "bollettino non trovato (si passa dal turno 15 al 17)"
   },
@@ -929,24 +842,24 @@
    "nota": "bollettino non trovato (si passa dal turno 16 al 18)"
   },
   {
-   "provincia": "AP",
-   "turno": 4,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+   "provincia": "BL",
+   "turno": 15,
+   "nota": "bollettino non trovato (si passa dal turno 14 al 16)"
   },
   {
-   "provincia": "AP",
+   "provincia": "KR",
    "turno": 5,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
-  },
-  {
-   "provincia": "AP",
-   "turno": 6,
-   "nota": "bollettino non trovato (si passa dal turno 3 al 7)"
+   "nota": "bollettino non trovato (si passa dal turno 4 al 6)"
   },
   {
    "provincia": "GE",
    "turno": 6,
    "nota": "bollettino non trovato (si passa dal turno 5 al 7)"
+  },
+  {
+   "provincia": "TA",
+   "turno": 10,
+   "nota": "bollettino non trovato (si passa dal turno 9 al 11)"
   },
   {
    "provincia": "SS",
@@ -964,24 +877,9 @@
    "nota": "bollettino non trovato (si passa dal turno 7 al 9)"
   },
   {
-   "provincia": "PI",
-   "turno": 9,
-   "nota": "bollettino non trovato (si passa dal turno 8 al 10)"
-  },
-  {
    "provincia": "RO",
    "turno": 3,
    "nota": "bollettino non trovato (si passa dal turno 2 al 4)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 12,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
-  },
-  {
-   "provincia": "TV",
-   "turno": 13,
-   "nota": "bollettino non trovato (si passa dal turno 11 al 14)"
   }
  ],
  "decretiIgnorati": [
@@ -1061,6 +959,13 @@
    "data": "2026-12-16",
    "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21907",
    "pagine": 4
+  },
+  {
+   "provincia": "AV",
+   "turno": null,
+   "data": "2026-12-25",
+   "url": "https://atavellino.it/wp-content/uploads/2026/08/Diponibilita-primo-turno-di-nomina-supplenze.pdf",
+   "pagine": 13
   },
   {
    "provincia": "SA",
@@ -1567,6 +1472,20 @@
    "pagine": 3
   },
   {
+   "provincia": "BA",
+   "turno": null,
+   "data": "2026-12-25",
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/turno-1_Firmato.pdf",
+   "pagine": 4
+  },
+  {
+   "provincia": "LU",
+   "turno": null,
+   "data": "2026-09-03",
+   "url": "https://ustlucca.it/wp-content/uploads/2026/09/m_pi.AOOUSPLU.REGISTRO-UFFICIALEU.0002674.03-09-2026-NOMINE-TERZA-FASCIA.pdf",
+   "pagine": 2
+  },
+  {
    "provincia": "PO",
    "turno": 13,
    "data": "2026-12-25",
@@ -1753,13 +1672,6 @@
    "turno": null,
    "data": "2026-12-25",
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/09/m_pi.AOOUSPPZ.REGISTRO-UFFICIALEU.0011335.22-09-2026.pdf",
-   "pagine": 3
-  },
-  {
-   "provincia": "KR",
-   "turno": null,
-   "data": "2026-10-26",
-   "url": "https://www.istruzione.calabria.it/crotone/wp-content/uploads/2026/10/integrazione-al-quarto-turno-di-nomine-a-tempo-determinato-personale-docente-a.s.-2026-2027U.0005587.26-10-2026.pdf",
    "pagine": 3
   },
   {
